@@ -5,18 +5,23 @@ description = "Sync YouTube watch history to Obsidian Vault using Gemini"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
+    "argon2-cffi>=25.1.0",
+    "fastapi>=0.162.5",
     "google-genai>=0.3.0",
     "mcp>=1.28.1",
     "pydantic>=2.0.0",
     "python-dotenv>=1.0.0",
+    "python-multipart>=0.0.31",
     "requests>=2.31.0",
     "tenacity>=8.2.0",
+    "uvicorn>=0.42.0",
     "youtube-transcript-api>=0.6.2",
-    "yt-dlp>=2026.6.9"
+    "yt-dlp>=2026.6.9",
 ]
 
 [dependency-groups]
 dev = [
+    "httpx>=0.28.1",
     "mkdocs>=1.6.1",
     "mkdocs-material>=9.7.6",
     "pytest>=9.0.3",
