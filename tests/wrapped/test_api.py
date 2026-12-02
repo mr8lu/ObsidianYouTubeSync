@@ -268,3 +268,39 @@ def test_patch_me_and_delete_me_account_isolation(temp_data_dir: Path) -> None:
     assert c2.get("/api/me").status_code == 200
     assert len(c2.get("/api/uploads").json()["uploads"]) == 1
     assert c2.get(f"/api/public/share/{s2['token']}").status_code == 200
+
+
+def test_spa_fallback_and_hashed_asset_caching(
+    temp_data_dir: Path,
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    fake_dist = tmp_path / "dist"
+    assets_dir = fake_dist / "assets"
+    assets_dir.mkdir(parents=True, exist_ok=True)
+    (fake_dist / "index.html").write_text(
+        "<!doctype html><html><head><title>YouTube Wrapped (beta)</title></head><body><div id='root'></div></body></html>",
+        encoding="utf-8",
+    )
+    (assets_dir / "index-abc123.js").write_text("console.log('wrapped');", encoding="utf-8")
+    monkeypatch.setattr(app_mod, "WEB_DIST_DIR", fake_dist)
+
+    client = TestClient(app)
+
+    r_root = client.get("/")
+    assert r_root.status_code == 200
+    assert "YouTube Wrapped (beta)" in r_root.text
+    assert r_root.headers.get("Cache-Control") == "no-cache"
+
+    r_share_deep = client.get("/s/test-token-123")
+    assert r_share_deep.status_code == 200
+    assert "YouTube Wrapped (beta)" in r_share_deep.text
+
+    r_asset = client.get("/assets/index-abc123.js")
+    assert r_asset.status_code == 200
+    assert "immutable" in (r_asset.headers.get("Cache-Control") or "")
+
+    r_api_404 = client.get("/api/does-not-exist")
+    assert r_api_404.status_code == 404
+    assert r_api_404.json()["detail"] == "Not Found"
+

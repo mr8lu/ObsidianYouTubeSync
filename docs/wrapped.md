@@ -45,3 +45,15 @@ uv run python -m wrapped.app
 # or
 uv run uvicorn wrapped.app:app --host 127.0.0.1 --port 8765
 ```
+
+### Frontend Build (`web/`)
+
+The React + Vite + TypeScript frontend lives in `web/` and builds static assets into `web/dist`, which FastAPI serves at `/` with SPA fallback (including `/s/:token` share links) and immutable cache headers for content-hashed assets under `/assets/`.
+
+```bash
+cd web
+NODE_OPTIONS=--max-old-space-size=512 npm install
+NODE_OPTIONS=--max-old-space-size=512 npm run typecheck
+NODE_OPTIONS=--max-old-space-size=512 npm run build
+```
+

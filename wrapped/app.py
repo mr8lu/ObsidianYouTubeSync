@@ -5,6 +5,7 @@ from __future__ import annotations
 import logging
 import os
 import threading
+from pathlib import Path
 from typing import Any, Callable, Dict, Optional
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
@@ -21,6 +22,7 @@ from fastapi import (
     UploadFile,
     status,
 )
+from fastapi.responses import FileResponse
 from pydantic import BaseModel, Field
 
 from wrapped import aggregates, auth, db, enrich, tagger, takeout
@@ -28,7 +30,8 @@ from wrapped import aggregates, auth, db, enrich, tagger, takeout
 logger = logging.getLogger(__name__)
 
 MAX_UPLOAD_BYTES = 50 * 1024 * 1024  # 50 MB request cap
-APP_VERSION = "0.3.0"
+APP_VERSION = "0.4.0"
+WEB_DIST_DIR = Path(__file__).resolve().parent.parent / "web" / "dist"
 _BACKGROUND_WORKER_LOCK = threading.Lock()
 
 app = FastAPI(title="YouTube Wrapped API", version=APP_VERSION)
@@ -42,7 +45,7 @@ async def security_headers_middleware(request: Request, call_next: Callable[[Req
     response.headers["X-Frame-Options"] = "DENY"
     response.headers["Content-Security-Policy"] = (
         "default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; "
-        "script-src 'self'; connect-src 'self'; frame-ancestors 'none'"
+        "script-src 'self'; connect-src 'self' data: blob:; font-src 'self' data:; frame-ancestors 'none'"
     )
     return response
 
@@ -484,6 +487,46 @@ def api_delete_my_data(
     with db.db_session() as conn:
         deleted = db.delete_all_data_for_user(user_id, conn)
     return {"ok": True, "deleted": deleted}
+
+
+def _serve_spa_or_static(full_path: str) -> Response:
+    """Serve static assets from web/dist with cache headers, or fall back to index.html for SPA routes."""
+    norm = full_path.lstrip("/")
+    if norm == "api" or norm.startswith("api/"):
+        raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="Not Found")
+
+    dist_root = WEB_DIST_DIR.resolve()
+    if norm and dist_root.is_dir():
+        candidate = (dist_root / norm).resolve()
+        if dist_root in candidate.parents and candidate.is_file():
+            headers: Dict[str, str] = {}
+            if norm.startswith("assets/"):
+                headers["Cache-Control"] = "public, max-age=31536000, immutable"
+            else:
+                headers["Cache-Control"] = "public, max-age=3600"
+            return FileResponse(candidate, headers=headers)
+
+    index_file = dist_root / "index.html"
+    if index_file.is_file():
+        return FileResponse(
+            index_file,
+            media_type="text/html",
+            headers={"Cache-Control": "no-cache"},
+        )
+    raise HTTPException(
+        status_code=status.HTTP_404_NOT_FOUND,
+        detail="Frontend build not found (run npm run build in web/)",
+    )
+
+
+@app.get("/", include_in_schema=False)
+def spa_root() -> Response:
+    return _serve_spa_or_static("")
+
+
+@app.get("/{full_path:path}", include_in_schema=False)
+def spa_fallback(full_path: str) -> Response:
+    return _serve_spa_or_static(full_path)
 
 
 def resolve_bind_host() -> str:
