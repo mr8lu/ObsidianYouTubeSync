@@ -177,16 +177,16 @@ def run_enrichment_background_job(user_id: int, upload_id: int, job_id: int) -> 
                     topics_status_message=tag_stats.get("message"),
                 )
 
-                final_status = "partial" if tag_stats.get("status") == "partial_daily_cap" else "ready"
+                final_job_status = "partial" if tag_stats.get("status") == "partial_daily_cap" else "ready"
                 final_msg = (
                     f"Ready (enriched {enrich_stats.get('total', 0)} videos; {tag_stats.get('message', '')})"
                 )
-                db.update_upload_status_for_user(user_id, conn, upload_id, status=final_status)
+                db.update_upload_status_for_user(user_id, conn, upload_id, status="ready")
                 db.update_job_for_user(
                     user_id,
                     conn,
                     job_id,
-                    status=final_status,
+                    status=final_job_status,
                     progress=100,
                     total=100,
                     message=final_msg,

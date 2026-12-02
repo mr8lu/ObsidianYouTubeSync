@@ -215,3 +215,52 @@ def test_cli_commands(temp_db: Path, tmp_path: Path, capsys: pytest.CaptureFixtu
     capsys.readouterr()
     assert cli.main(["list-users"]) == 0
     assert json.loads(capsys.readouterr().out) == []
+
+
+def test_cli_seed_demo(
+    temp_db: Path,
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+    capsys: pytest.CaptureFixture[str],
+) -> None:
+    monkeypatch.setattr(cli, "load_dotenv", lambda *a, **kw: False)
+    monkeypatch.setenv("GEMINI_API_KEY", "")
+    cred_file = tmp_path / "demo-credentials.txt"
+
+    assert cli.main(["seed-demo", "--credentials-file", str(cred_file)]) == 0
+    stdout = capsys.readouterr().out
+    assert str(cred_file) in stdout
+
+    assert cred_file.is_file()
+    assert (cred_file.stat().st_mode & 0o777) == 0o600
+
+    kv = {}
+    for line in cred_file.read_text(encoding="utf-8").splitlines():
+        if line and not line.startswith("#") and "=" in line:
+            k, v = line.split("=", 1)
+            kv[k.strip()] = v.strip()
+
+    assert kv["DEMO_EMAIL"] == "demo@wrapped.local"
+    assert len(kv["DEMO_PASSWORD"]) >= 16
+    assert kv["SECOND_EMAIL"] == "isolated@wrapped.local"
+    assert len(kv["SECOND_PASSWORD"]) >= 16
+    assert kv["DEMO_PASSWORD"] not in stdout
+    assert kv["SECOND_PASSWORD"] not in stdout
+    for idx in (1, 2, 3):
+        code = kv[f"INVITE_CODE_{idx}"]
+        assert len(code) >= 8
+        assert code not in stdout
+
+    client = TestClient(app)
+    r_login = client.post(
+        "/api/auth/login",
+        json={"email": kv["DEMO_EMAIL"], "password": kv["DEMO_PASSWORD"]},
+    )
+    assert r_login.status_code == 200
+    r_recap = client.get("/api/recap")
+    assert r_recap.status_code == 200
+    data = r_recap.json()
+    assert data["year"] == 2026
+    assert data["total_watches"] > 800
+    assert len(data["top_channels"]) > 0
+

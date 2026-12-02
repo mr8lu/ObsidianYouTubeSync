@@ -38,6 +38,7 @@ site/
 
 !docs/**/*.md
 !docs/*.md
+!docs/wrapped.md
 
 # YouTube Wrapped runtime & generated data
 sample/
