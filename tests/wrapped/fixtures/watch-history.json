@@ -1,0 +1,86 @@
+[
+  {
+    "header": "YouTube",
+    "title": "Watched Building a Sparse Mixture-of-Experts Router",
+    "titleUrl": "https://www.youtube.com/watch?v\\u003ddQw4w9WgXcQ",
+    "subtitles": [
+      {
+        "name": "Neural Forge Lab (Fictional)",
+        "url": "https://www.youtube.com/channel/UCfict01NeuralForgeLab01"
+      }
+    ],
+    "time": "2026-07-15T20:15:02.000Z",
+    "products": ["YouTube"],
+    "activityControls": ["YouTube watch history"]
+  },
+  {
+    "header": "YouTube",
+    "title": "Watched Building a Sparse Mixture-of-Experts Router",
+    "titleUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    "subtitles": [
+      {
+        "name": "Neural Forge Lab (Fictional)",
+        "url": "https://www.youtube.com/channel/UCfict01NeuralForgeLab01"
+      }
+    ],
+    "time": "2026-07-15T20:15:02.000Z",
+    "products": ["YouTube"]
+  },
+  {
+    "header": "YouTube Music",
+    "title": "Watched Neon Harbour - Midnight Overpass",
+    "titleUrl": "https://music.youtube.com/watch?v=mus12345678",
+    "subtitles": [
+      {
+        "name": "Synthwave Attic Records (Fictional)",
+        "url": "https://www.youtube.com/channel/UCfict15SynthwaveAttic15"
+      }
+    ],
+    "time": "2026-08-01T14:00:00.000Z",
+    "products": ["YouTube"]
+  },
+  {
+    "header": "YouTube",
+    "title": "Watched 60-Second Git Bisect Trick #shorts",
+    "titleUrl": "https://www.youtube.com/shorts/sht12345678",
+    "subtitles": [
+      {
+        "name": "KernelCraft Studio (Fictional)",
+        "url": "https://www.youtube.com/channel/UCfict02KernelCraftHQ002"
+      }
+    ],
+    "time": "2026-08-02T19:30:00.000Z",
+    "products": ["YouTube"]
+  },
+  {
+    "header": "YouTube",
+    "title": "Watched Cloud Sponsor Spot",
+    "titleUrl": "https://www.youtube.com/watch?v=ads12345678",
+    "details": [
+      {
+        "name": "From Google Ads"
+      }
+    ],
+    "time": "2026-08-03T10:00:00.000Z",
+    "products": ["YouTube"]
+  },
+  {
+    "header": "YouTube",
+    "title": "Watched a video that has been removed",
+    "time": "2026-08-04T11:00:00.000Z",
+    "products": ["YouTube"]
+  },
+  {
+    "header": "YouTube Music",
+    "title": "Visited YouTube Music",
+    "time": "2026-08-05T12:00:00.000Z",
+    "products": ["YouTube"]
+  },
+  {
+    "header": "YouTube",
+    "title": "Watched a post from Neural Forge Lab",
+    "titleUrl": "https://www.youtube.com/post/Ugkx123456",
+    "time": "2026-08-06T12:00:00.000Z",
+    "products": ["YouTube"]
+  }
+]

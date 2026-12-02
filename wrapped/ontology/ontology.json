@@ -1,0 +1,6268 @@
+{
+  "version": "1.0.0",
+  "facets": [
+    {
+      "id": "person",
+      "label": "Person",
+      "aliases": [
+        "Person/",
+        "People"
+      ],
+      "description": "An individual person mentioned or featured in the video."
+    },
+    {
+      "id": "organization",
+      "label": "Organization",
+      "aliases": [
+        "Organization/",
+        "Company",
+        "Company/"
+      ],
+      "description": "A company, institution, team, band, or non-profit organization."
+    },
+    {
+      "id": "place",
+      "label": "Place",
+      "aliases": [
+        "Location",
+        "Location/",
+        "Place/"
+      ],
+      "description": "A geographic city, country, landmark, or region."
+    },
+    {
+      "id": "creator",
+      "label": "Creator",
+      "aliases": [
+        "Channel",
+        "Channel/",
+        "Creator/"
+      ],
+      "description": "A YouTube channel or content creator."
+    },
+    {
+      "id": "product",
+      "label": "Product",
+      "aliases": [
+        "Product/",
+        "Tool",
+        "Software"
+      ],
+      "description": "A hardware device, software tool, or consumer product."
+    },
+    {
+      "id": "event",
+      "label": "Event",
+      "aliases": [
+        "Event/",
+        "Conference",
+        "Tournament"
+      ],
+      "description": "A conference, tournament, historical event, or live gathering."
+    },
+    {
+      "id": "work",
+      "label": "Work",
+      "aliases": [
+        "Work/",
+        "Film",
+        "Book",
+        "Game",
+        "Album"
+      ],
+      "description": "A creative work such as a film, book, video game, show, or album."
+    }
+  ],
+  "formats": [
+    "Tutorial",
+    "Review",
+    "Reaction",
+    "Podcast",
+    "Interview",
+    "Documentary",
+    "Music Video",
+    "Live Stream",
+    "News Report",
+    "Vlog",
+    "Short",
+    "Compilation",
+    "Lecture",
+    "Unboxing"
+  ],
+  "nodes": [
+    {
+      "id": "technology",
+      "label": "Technology",
+      "level": 1,
+      "parent": null,
+      "aliases": [
+        "Tech"
+      ],
+      "description": "Computing, software, hardware, artificial intelligence, and digital innovation.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "technology/ai",
+      "label": "Artificial Intelligence",
+      "level": 2,
+      "parent": "technology",
+      "aliases": [
+        "ArtificialIntelligence",
+        "Technology/ArtificialIntelligence",
+        "AI"
+      ],
+      "description": "Artificial Intelligence videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "technology/ai/machine-learning",
+      "label": "Machine Learning",
+      "level": 3,
+      "parent": "technology/ai",
+      "aliases": [
+        "MachineLearning",
+        "Technology/ArtificialIntelligence/MachineLearning",
+        "ML"
+      ],
+      "description": "Machine Learning videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "technology/ai/natural-language-processing",
+      "label": "Natural Language Processing",
+      "level": 3,
+      "parent": "technology/ai",
+      "aliases": [
+        "NaturalLanguageProcessing",
+        "Technology/ArtificialIntelligence/NaturalLanguageProcessing",
+        "NLP"
+      ],
+      "description": "Natural Language Processing videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "technology/ai/computer-vision",
+      "label": "Computer Vision",
+      "level": 3,
+      "parent": "technology/ai",
+      "aliases": [
+        "ComputerVision",
+        "Technology/ArtificialIntelligence/ComputerVision"
+      ],
+      "description": "Computer Vision videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "technology/ai/reinforcement-learning",
+      "label": "Reinforcement Learning",
+      "level": 3,
+      "parent": "technology/ai",
+      "aliases": [
+        "ReinforcementLearning",
+        "Technology/ArtificialIntelligence/ReinforcementLearning"
+      ],
+      "description": "Reinforcement Learning videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "technology/ai/generative-ai",
+      "label": "Generative AI",
+      "level": 3,
+      "parent": "technology/ai",
+      "aliases": [
+        "GenerativeAI",
+        "Technology/ArtificialIntelligence/GenerativeAI",
+        "GenAI"
+      ],
+      "description": "Generative AI videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "technology/ai/large-language-models",
+      "label": "Large Language Models",
+      "level": 3,
+      "parent": "technology/ai",
+      "aliases": [
+        "LargeLanguageModels",
+        "Technology/ArtificialIntelligence/LargeLanguageModels",
+        "LLMs"
+      ],
+      "description": "Large Language Models videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "technology/ai/ai-ethics",
+      "label": "AI Ethics",
+      "level": 3,
+      "parent": "technology/ai",
+      "aliases": [
+        "AIEthics",
+        "Technology/ArtificialIntelligence/AIEthics"
+      ],
+      "description": "AI Ethics videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "technology/ai/ai-agents",
+      "label": "AI Agents",
+      "level": 3,
+      "parent": "technology/ai",
+      "aliases": [
+        "AIAgents",
+        "AutonomousAgents"
+      ],
+      "description": "AI Agents videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "technology/software-engineering",
+      "label": "Software Engineering",
+      "level": 2,
+      "parent": "technology",
+      "aliases": [
+        "SoftwareEngineering",
+        "Technology/SoftwareEngineering",
+        "Programming",
+        "Coding"
+      ],
+      "description": "Software Engineering videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "technology/software-engineering/web-development",
+      "label": "Web Development",
+      "level": 3,
+      "parent": "technology/software-engineering",
+      "aliases": [
+        "WebDevelopment",
+        "Technology/SoftwareEngineering/WebDevelopment"
+      ],
+      "description": "Web Development videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "technology/software-engineering/mobile-development",
+      "label": "Mobile Development",
+      "level": 3,
+      "parent": "technology/software-engineering",
+      "aliases": [
+        "MobileDevelopment",
+        "Technology/SoftwareEngineering/MobileDevelopment"
+      ],
+      "description": "Mobile Development videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "technology/software-engineering/devops",
+      "label": "DevOps",
+      "level": 3,
+      "parent": "technology/software-engineering",
+      "aliases": [
+        "Technology/SoftwareEngineering/DevOps",
+        "PlatformEngineering"
+      ],
+      "description": "DevOps videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "technology/software-engineering/system-design",
+      "label": "System Design",
+      "level": 3,
+      "parent": "technology/software-engineering",
+      "aliases": [
+        "SystemDesign",
+        "Technology/SoftwareEngineering/SystemDesign",
+        "SoftwareArchitecture"
+      ],
+      "description": "System Design videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "technology/software-engineering/data-engineering",
+      "label": "Data Engineering",
+      "level": 3,
+      "parent": "technology/software-engineering",
+      "aliases": [
+        "DataEngineering",
+        "Technology/SoftwareEngineering/DataEngineering"
+      ],
+      "description": "Data Engineering videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "technology/software-engineering/security",
+      "label": "Application Security",
+      "level": 3,
+      "parent": "technology/software-engineering",
+      "aliases": [
+        "Security",
+        "Technology/SoftwareEngineering/Security",
+        "AppSec"
+      ],
+      "description": "Application Security videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "technology/software-engineering/open-source",
+      "label": "Open Source",
+      "level": 3,
+      "parent": "technology/software-engineering",
+      "aliases": [
+        "OpenSource",
+        "Technology/SoftwareEngineering/OpenSource",
+        "FOSS"
+      ],
+      "description": "Open Source videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "technology/software-engineering/apis",
+      "label": "APIs",
+      "level": 3,
+      "parent": "technology/software-engineering",
+      "aliases": [
+        "Technology/SoftwareEngineering/APIs",
+        "REST",
+        "GraphQL"
+      ],
+      "description": "APIs videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "technology/software-engineering/programming-languages",
+      "label": "Programming Languages",
+      "level": 3,
+      "parent": "technology/software-engineering",
+      "aliases": [
+        "ProgrammingLanguages",
+        "Compilers"
+      ],
+      "description": "Programming Languages videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "technology/hardware",
+      "label": "Hardware",
+      "level": 2,
+      "parent": "technology",
+      "aliases": [
+        "Technology/Hardware",
+        "ComputerHardware"
+      ],
+      "description": "Hardware videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "technology/hardware/semiconductors",
+      "label": "Semiconductors",
+      "level": 3,
+      "parent": "technology/hardware",
+      "aliases": [
+        "Technology/Hardware/Semiconductors",
+        "Chips",
+        "GPUs"
+      ],
+      "description": "Semiconductors videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "technology/hardware/embedded-systems",
+      "label": "Embedded Systems",
+      "level": 3,
+      "parent": "technology/hardware",
+      "aliases": [
+        "EmbeddedSystems",
+        "Technology/Hardware/EmbeddedSystems",
+        "Microcontrollers"
+      ],
+      "description": "Embedded Systems videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "technology/hardware/computers",
+      "label": "Computers",
+      "level": 3,
+      "parent": "technology/hardware",
+      "aliases": [
+        "Technology/Hardware/Computers",
+        "PCBuilding",
+        "Laptops"
+      ],
+      "description": "Computers videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "technology/hardware/smartphones",
+      "label": "Smartphones",
+      "level": 3,
+      "parent": "technology/hardware",
+      "aliases": [
+        "MobileDevices",
+        "Phones"
+      ],
+      "description": "Smartphones videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "technology/hardware/audio-gear",
+      "label": "Audio Gear",
+      "level": 3,
+      "parent": "technology/hardware",
+      "aliases": [
+        "AudioHardware",
+        "Headphones"
+      ],
+      "description": "Audio Gear videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "technology/cloud-computing",
+      "label": "Cloud and Infrastructure",
+      "level": 2,
+      "parent": "technology",
+      "aliases": [
+        "CloudComputing",
+        "Technology/CloudComputing",
+        "Cloud"
+      ],
+      "description": "Cloud and Infrastructure videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "technology/cloud-computing/cloud-providers",
+      "label": "Cloud Providers",
+      "level": 3,
+      "parent": "technology/cloud-computing",
+      "aliases": [
+        "AWS",
+        "GCP",
+        "Azure"
+      ],
+      "description": "Cloud Providers videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "technology/cloud-computing/kubernetes-and-containers",
+      "label": "Kubernetes and Containers",
+      "level": 3,
+      "parent": "technology/cloud-computing",
+      "aliases": [
+        "Kubernetes",
+        "Docker",
+        "Containers"
+      ],
+      "description": "Kubernetes and Containers videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "technology/cloud-computing/serverless",
+      "label": "Serverless",
+      "level": 3,
+      "parent": "technology/cloud-computing",
+      "aliases": [
+        "ServerlessComputing"
+      ],
+      "description": "Serverless videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "technology/cloud-computing/home-lab",
+      "label": "Home Lab",
+      "level": 3,
+      "parent": "technology/cloud-computing",
+      "aliases": [
+        "Homelab",
+        "SelfHosting"
+      ],
+      "description": "Home Lab videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "technology/cybersecurity",
+      "label": "Cybersecurity",
+      "level": 2,
+      "parent": "technology",
+      "aliases": [
+        "Technology/Cybersecurity",
+        "InfoSec"
+      ],
+      "description": "Cybersecurity videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "technology/cybersecurity/ethical-hacking",
+      "label": "Ethical Hacking",
+      "level": 3,
+      "parent": "technology/cybersecurity",
+      "aliases": [
+        "PenetrationTesting",
+        "Pentesting",
+        "CTF"
+      ],
+      "description": "Ethical Hacking videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "technology/cybersecurity/network-security",
+      "label": "Network Security",
+      "level": 3,
+      "parent": "technology/cybersecurity",
+      "aliases": [
+        "NetworkSecurity"
+      ],
+      "description": "Network Security videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "technology/cybersecurity/privacy-and-encryption",
+      "label": "Privacy and Encryption",
+      "level": 3,
+      "parent": "technology/cybersecurity",
+      "aliases": [
+        "DigitalPrivacy",
+        "Cryptography"
+      ],
+      "description": "Privacy and Encryption videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "technology/data-science",
+      "label": "Data Science",
+      "level": 2,
+      "parent": "technology",
+      "aliases": [
+        "DataScience",
+        "Technology/DataScience"
+      ],
+      "description": "Data Science videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "technology/data-science/data-visualization",
+      "label": "Data Visualization",
+      "level": 3,
+      "parent": "technology/data-science",
+      "aliases": [
+        "DataViz",
+        "BI"
+      ],
+      "description": "Data Visualization videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "technology/data-science/big-data",
+      "label": "Big Data",
+      "level": 3,
+      "parent": "technology/data-science",
+      "aliases": [
+        "BigData",
+        "Analytics"
+      ],
+      "description": "Big Data videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "technology/data-science/databases",
+      "label": "Databases",
+      "level": 3,
+      "parent": "technology/data-science",
+      "aliases": [
+        "SQL",
+        "NoSQL"
+      ],
+      "description": "Databases videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "technology/robotics",
+      "label": "Robotics and Automation",
+      "level": 2,
+      "parent": "technology",
+      "aliases": [
+        "Robotics",
+        "Technology/Robotics"
+      ],
+      "description": "Robotics and Automation videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "technology/robotics/humanoid-robots",
+      "label": "Humanoid Robots",
+      "level": 3,
+      "parent": "technology/robotics",
+      "aliases": [
+        "Humanoids"
+      ],
+      "description": "Humanoid Robots videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "technology/robotics/drones-and-uavs",
+      "label": "Drones and UAVs",
+      "level": 3,
+      "parent": "technology/robotics",
+      "aliases": [
+        "Drones"
+      ],
+      "description": "Drones and UAVs videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "technology/robotics/industrial-automation",
+      "label": "Industrial Automation",
+      "level": 3,
+      "parent": "technology/robotics",
+      "aliases": [
+        "Automation"
+      ],
+      "description": "Industrial Automation videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "technology/blockchain",
+      "label": "Blockchain and Web3",
+      "level": 2,
+      "parent": "technology",
+      "aliases": [
+        "Blockchain",
+        "Technology/Blockchain",
+        "Web3"
+      ],
+      "description": "Blockchain and Web3 videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "technology/blockchain/smart-contracts",
+      "label": "Smart Contracts",
+      "level": 3,
+      "parent": "technology/blockchain",
+      "aliases": [
+        "SmartContracts",
+        "DeFi"
+      ],
+      "description": "Smart Contracts videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "technology/blockchain/distributed-ledgers",
+      "label": "Distributed Ledgers",
+      "level": 3,
+      "parent": "technology/blockchain",
+      "aliases": [
+        "ConsensusProtocols"
+      ],
+      "description": "Distributed Ledgers videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "science",
+      "label": "Science",
+      "level": 1,
+      "parent": null,
+      "aliases": [
+        "Sciences"
+      ],
+      "description": "Natural, physical, mathematical, medical, and behavioral sciences.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "science/physics",
+      "label": "Physics",
+      "level": 2,
+      "parent": "science",
+      "aliases": [
+        "Science/Physics"
+      ],
+      "description": "Physics videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "science/physics/quantum-physics",
+      "label": "Quantum Physics",
+      "level": 3,
+      "parent": "science/physics",
+      "aliases": [
+        "QuantumMechanics"
+      ],
+      "description": "Quantum Physics videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "science/physics/astrophysics",
+      "label": "Astrophysics",
+      "level": 3,
+      "parent": "science/physics",
+      "aliases": [
+        "Cosmology"
+      ],
+      "description": "Astrophysics videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "science/physics/classical-mechanics",
+      "label": "Classical Mechanics",
+      "level": 3,
+      "parent": "science/physics",
+      "aliases": [
+        "Thermodynamics"
+      ],
+      "description": "Classical Mechanics videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "science/physics/particle-physics",
+      "label": "Particle Physics",
+      "level": 3,
+      "parent": "science/physics",
+      "aliases": [
+        "StandardModel"
+      ],
+      "description": "Particle Physics videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "science/chemistry",
+      "label": "Chemistry",
+      "level": 2,
+      "parent": "science",
+      "aliases": [
+        "Science/Chemistry"
+      ],
+      "description": "Chemistry videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "science/chemistry/organic-chemistry",
+      "label": "Organic Chemistry",
+      "level": 3,
+      "parent": "science/chemistry",
+      "aliases": [
+        "OrganicChemistry"
+      ],
+      "description": "Organic Chemistry videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "science/chemistry/materials-science",
+      "label": "Materials Science",
+      "level": 3,
+      "parent": "science/chemistry",
+      "aliases": [
+        "MaterialsScience",
+        "Nanotechnology"
+      ],
+      "description": "Materials Science videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "science/chemistry/chemical-experiments",
+      "label": "Chemical Experiments",
+      "level": 3,
+      "parent": "science/chemistry",
+      "aliases": [
+        "LabChemistry"
+      ],
+      "description": "Chemical Experiments videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "science/biology",
+      "label": "Biology",
+      "level": 2,
+      "parent": "science",
+      "aliases": [
+        "Science/Biology"
+      ],
+      "description": "Biology videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "science/biology/genetics",
+      "label": "Genetics",
+      "level": 3,
+      "parent": "science/biology",
+      "aliases": [
+        "Science/Biology/Genetics",
+        "Genomics",
+        "CRISPR"
+      ],
+      "description": "Genetics videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "science/biology/neuroscience",
+      "label": "Neuroscience",
+      "level": 3,
+      "parent": "science/biology",
+      "aliases": [
+        "Science/Biology/Neuroscience",
+        "BrainScience"
+      ],
+      "description": "Neuroscience videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "science/biology/ecology",
+      "label": "Ecology",
+      "level": 3,
+      "parent": "science/biology",
+      "aliases": [
+        "Science/Biology/Ecology",
+        "Ecosystems"
+      ],
+      "description": "Ecology videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "science/biology/microbiology",
+      "label": "Microbiology",
+      "level": 3,
+      "parent": "science/biology",
+      "aliases": [
+        "Virology",
+        "Bacteriology"
+      ],
+      "description": "Microbiology videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "science/biology/evolutionary-biology",
+      "label": "Evolutionary Biology",
+      "level": 3,
+      "parent": "science/biology",
+      "aliases": [
+        "Evolution"
+      ],
+      "description": "Evolutionary Biology videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "science/mathematics",
+      "label": "Mathematics",
+      "level": 2,
+      "parent": "science",
+      "aliases": [
+        "Science/Mathematics",
+        "Math"
+      ],
+      "description": "Mathematics videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "science/mathematics/statistics",
+      "label": "Statistics",
+      "level": 3,
+      "parent": "science/mathematics",
+      "aliases": [
+        "Science/Mathematics/Statistics",
+        "Probability"
+      ],
+      "description": "Statistics videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "science/mathematics/linear-algebra",
+      "label": "Linear Algebra",
+      "level": 3,
+      "parent": "science/mathematics",
+      "aliases": [
+        "LinearAlgebra",
+        "Science/Mathematics/LinearAlgebra"
+      ],
+      "description": "Linear Algebra videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "science/mathematics/calculus",
+      "label": "Calculus",
+      "level": 3,
+      "parent": "science/mathematics",
+      "aliases": [
+        "Science/Mathematics/Calculus",
+        "DifferentialEquations"
+      ],
+      "description": "Calculus videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "science/mathematics/number-theory",
+      "label": "Number Theory",
+      "level": 3,
+      "parent": "science/mathematics",
+      "aliases": [
+        "NumberTheory",
+        "DiscreteMath"
+      ],
+      "description": "Number Theory videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "science/space-exploration",
+      "label": "Space and Astronomy",
+      "level": 2,
+      "parent": "science",
+      "aliases": [
+        "SpaceExploration",
+        "Science/SpaceExploration",
+        "Astronomy"
+      ],
+      "description": "Space and Astronomy videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "science/space-exploration/rocketry-and-launch",
+      "label": "Rocketry and Launch",
+      "level": 3,
+      "parent": "science/space-exploration",
+      "aliases": [
+        "Rocketry",
+        "Spaceflight"
+      ],
+      "description": "Rocketry and Launch videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "science/space-exploration/planetary-science",
+      "label": "Planetary Science",
+      "level": 3,
+      "parent": "science/space-exploration",
+      "aliases": [
+        "Exoplanets",
+        "SolarSystem"
+      ],
+      "description": "Planetary Science videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "science/space-exploration/telescopes-and-observation",
+      "label": "Telescopes and Observation",
+      "level": 3,
+      "parent": "science/space-exploration",
+      "aliases": [
+        "JWST",
+        "Stargazing"
+      ],
+      "description": "Telescopes and Observation videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "science/climate-science",
+      "label": "Earth and Climate Science",
+      "level": 2,
+      "parent": "science",
+      "aliases": [
+        "ClimateScience",
+        "Science/ClimateScience",
+        "EarthScience"
+      ],
+      "description": "Earth and Climate Science videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "science/climate-science/meteorology",
+      "label": "Meteorology",
+      "level": 3,
+      "parent": "science/climate-science",
+      "aliases": [
+        "Weather",
+        "AtmosphericScience"
+      ],
+      "description": "Meteorology videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "science/climate-science/geology",
+      "label": "Geology",
+      "level": 3,
+      "parent": "science/climate-science",
+      "aliases": [
+        "PlateTectonics",
+        "Volcanology"
+      ],
+      "description": "Geology videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "science/climate-science/oceanography",
+      "label": "Oceanography",
+      "level": 3,
+      "parent": "science/climate-science",
+      "aliases": [
+        "MarineScience"
+      ],
+      "description": "Oceanography videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "science/medicine",
+      "label": "Medicine",
+      "level": 2,
+      "parent": "science",
+      "aliases": [
+        "Science/Medicine",
+        "Health/Medicine",
+        "MedicalScience"
+      ],
+      "description": "Medicine videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "science/medicine/pharmacology",
+      "label": "Pharmacology",
+      "level": 3,
+      "parent": "science/medicine",
+      "aliases": [
+        "Science/Medicine/Pharmacology"
+      ],
+      "description": "Pharmacology videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "science/medicine/surgery",
+      "label": "Surgery",
+      "level": 3,
+      "parent": "science/medicine",
+      "aliases": [
+        "Science/Medicine/Surgery"
+      ],
+      "description": "Surgery videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "science/medicine/public-health",
+      "label": "Public Health",
+      "level": 3,
+      "parent": "science/medicine",
+      "aliases": [
+        "PublicHealth",
+        "Science/Medicine/PublicHealth",
+        "Epidemiology"
+      ],
+      "description": "Public Health videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "science/medicine/clinical-research",
+      "label": "Clinical Research",
+      "level": 3,
+      "parent": "science/medicine",
+      "aliases": [
+        "MedicalTrials"
+      ],
+      "description": "Clinical Research videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "science/psychology",
+      "label": "Psychology",
+      "level": 2,
+      "parent": "science",
+      "aliases": [
+        "Science/Psychology"
+      ],
+      "description": "Psychology videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "science/psychology/cognitive-psychology",
+      "label": "Cognitive Psychology",
+      "level": 3,
+      "parent": "science/psychology",
+      "aliases": [
+        "Cognition",
+        "BehavioralScience"
+      ],
+      "description": "Cognitive Psychology videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "science/psychology/social-psychology",
+      "label": "Social Psychology",
+      "level": 3,
+      "parent": "science/psychology",
+      "aliases": [
+        "HumanBehavior"
+      ],
+      "description": "Social Psychology videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "science/psychology/developmental-psychology",
+      "label": "Developmental Psychology",
+      "level": 3,
+      "parent": "science/psychology",
+      "aliases": [
+        "DevelopmentalPsychology"
+      ],
+      "description": "Developmental Psychology videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "education-and-learning",
+      "label": "Education and Learning",
+      "level": 1,
+      "parent": null,
+      "aliases": [
+        "Education"
+      ],
+      "description": "Academic study, skill acquisition, tutorials, languages, and personal growth.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "education-and-learning/online-learning",
+      "label": "Online Learning",
+      "level": 2,
+      "parent": "education-and-learning",
+      "aliases": [
+        "OnlineLearning",
+        "Education/OnlineLearning",
+        "MOOCs"
+      ],
+      "description": "Online Learning videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "education-and-learning/online-learning/study-techniques",
+      "label": "Study Techniques",
+      "level": 3,
+      "parent": "education-and-learning/online-learning",
+      "aliases": [
+        "StudySkills",
+        "SpacedRepetition"
+      ],
+      "description": "Study Techniques videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "education-and-learning/online-learning/exam-preparation",
+      "label": "Exam Preparation",
+      "level": 3,
+      "parent": "education-and-learning/online-learning",
+      "aliases": [
+        "TestPrep"
+      ],
+      "description": "Exam Preparation videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "education-and-learning/online-learning/career-upskilling",
+      "label": "Career Upskilling",
+      "level": 3,
+      "parent": "education-and-learning/online-learning",
+      "aliases": [
+        "Bootcamps",
+        "Certifications"
+      ],
+      "description": "Career Upskilling videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "education-and-learning/languages",
+      "label": "Languages",
+      "level": 2,
+      "parent": "education-and-learning",
+      "aliases": [
+        "Education/Languages",
+        "LanguageLearning"
+      ],
+      "description": "Languages videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "education-and-learning/languages/english-and-writing",
+      "label": "English and Writing",
+      "level": 3,
+      "parent": "education-and-learning/languages",
+      "aliases": [
+        "Grammar",
+        "ESL"
+      ],
+      "description": "English and Writing videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "education-and-learning/languages/east-asian-languages",
+      "label": "East Asian Languages",
+      "level": 3,
+      "parent": "education-and-learning/languages",
+      "aliases": [
+        "Japanese",
+        "Mandarin",
+        "Korean"
+      ],
+      "description": "East Asian Languages videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "education-and-learning/languages/european-languages",
+      "label": "European Languages",
+      "level": 3,
+      "parent": "education-and-learning/languages",
+      "aliases": [
+        "Spanish",
+        "French",
+        "German"
+      ],
+      "description": "European Languages videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "education-and-learning/languages/linguistics",
+      "label": "Linguistics",
+      "level": 3,
+      "parent": "education-and-learning/languages",
+      "aliases": [
+        "Phonetics",
+        "Etymology"
+      ],
+      "description": "Linguistics videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "education-and-learning/self-improvement",
+      "label": "Self Improvement",
+      "level": 2,
+      "parent": "education-and-learning",
+      "aliases": [
+        "SelfImprovement",
+        "Education/SelfImprovement",
+        "PersonalDevelopment"
+      ],
+      "description": "Self Improvement videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "education-and-learning/self-improvement/productivity",
+      "label": "Productivity",
+      "level": 3,
+      "parent": "education-and-learning/self-improvement",
+      "aliases": [
+        "Education/SelfImprovement/Productivity",
+        "TimeManagement",
+        "PKM"
+      ],
+      "description": "Productivity videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "education-and-learning/self-improvement/mindset",
+      "label": "Mindset",
+      "level": 3,
+      "parent": "education-and-learning/self-improvement",
+      "aliases": [
+        "Education/SelfImprovement/Mindset",
+        "Habits"
+      ],
+      "description": "Mindset videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "education-and-learning/self-improvement/communication",
+      "label": "Communication",
+      "level": 3,
+      "parent": "education-and-learning/self-improvement",
+      "aliases": [
+        "Education/SelfImprovement/Communication",
+        "PublicSpeaking"
+      ],
+      "description": "Communication videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "education-and-learning/academic-research",
+      "label": "Academic Research",
+      "level": 2,
+      "parent": "education-and-learning",
+      "aliases": [
+        "AcademicResearch",
+        "Education/AcademicResearch"
+      ],
+      "description": "Academic Research videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "education-and-learning/academic-research/research-methods",
+      "label": "Research Methods",
+      "level": 3,
+      "parent": "education-and-learning/academic-research",
+      "aliases": [
+        "PeerReview",
+        "AcademicWriting"
+      ],
+      "description": "Research Methods videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "education-and-learning/academic-research/university-lectures",
+      "label": "University Lectures",
+      "level": 3,
+      "parent": "education-and-learning/academic-research",
+      "aliases": [
+        "OpenCourseWare"
+      ],
+      "description": "University Lectures videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "education-and-learning/tutorial-and-how-to",
+      "label": "Tutorials and How-To",
+      "level": 2,
+      "parent": "education-and-learning",
+      "aliases": [
+        "TutorialAndHowTo",
+        "Education/TutorialAndHowTo",
+        "HowTo"
+      ],
+      "description": "Tutorials and How-To videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "education-and-learning/tutorial-and-how-to/software-tutorials",
+      "label": "Software Tutorials",
+      "level": 3,
+      "parent": "education-and-learning/tutorial-and-how-to",
+      "aliases": [
+        "ToolGuides"
+      ],
+      "description": "Software Tutorials videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "education-and-learning/tutorial-and-how-to/life-hacks",
+      "label": "Life Hacks",
+      "level": 3,
+      "parent": "education-and-learning/tutorial-and-how-to",
+      "aliases": [
+        "PracticalSkills"
+      ],
+      "description": "Life Hacks videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "education-and-learning/stem-education",
+      "label": "STEM Education",
+      "level": 2,
+      "parent": "education-and-learning",
+      "aliases": [
+        "STEM"
+      ],
+      "description": "STEM Education videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "education-and-learning/stem-education/science-explainers",
+      "label": "Science Explainers",
+      "level": 3,
+      "parent": "education-and-learning/stem-education",
+      "aliases": [
+        "PopSci"
+      ],
+      "description": "Science Explainers videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "education-and-learning/stem-education/math-explainers",
+      "label": "Math Explainers",
+      "level": 3,
+      "parent": "education-and-learning/stem-education",
+      "aliases": [
+        "VisualMath"
+      ],
+      "description": "Math Explainers videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "business-and-finance",
+      "label": "Business and Finance",
+      "level": 1,
+      "parent": null,
+      "aliases": [
+        "Business"
+      ],
+      "description": "Entrepreneurship, investing, economics, management, and corporate strategy.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "business-and-finance/entrepreneurship",
+      "label": "Entrepreneurship",
+      "level": 2,
+      "parent": "business-and-finance",
+      "aliases": [
+        "Business/Entrepreneurship"
+      ],
+      "description": "Entrepreneurship videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "business-and-finance/entrepreneurship/startups",
+      "label": "Startups",
+      "level": 3,
+      "parent": "business-and-finance/entrepreneurship",
+      "aliases": [
+        "Business/Entrepreneurship/Startups",
+        "Founders"
+      ],
+      "description": "Startups videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "business-and-finance/entrepreneurship/venture-capital",
+      "label": "Venture Capital",
+      "level": 3,
+      "parent": "business-and-finance/entrepreneurship",
+      "aliases": [
+        "VentureCapital",
+        "Business/Entrepreneurship/VentureCapital"
+      ],
+      "description": "Venture Capital videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "business-and-finance/entrepreneurship/fundraising",
+      "label": "Fundraising",
+      "level": 3,
+      "parent": "business-and-finance/entrepreneurship",
+      "aliases": [
+        "Business/Entrepreneurship/Fundraising",
+        "Pitching"
+      ],
+      "description": "Fundraising videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "business-and-finance/entrepreneurship/bootstrapping",
+      "label": "Bootstrapping",
+      "level": 3,
+      "parent": "business-and-finance/entrepreneurship",
+      "aliases": [
+        "IndieHacking",
+        "Solopreneur"
+      ],
+      "description": "Bootstrapping videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "business-and-finance/finance",
+      "label": "Finance",
+      "level": 2,
+      "parent": "business-and-finance",
+      "aliases": [
+        "Business/Finance"
+      ],
+      "description": "Finance videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "business-and-finance/finance/investing",
+      "label": "Investing",
+      "level": 3,
+      "parent": "business-and-finance/finance",
+      "aliases": [
+        "Business/Finance/Investing",
+        "PortfolioManagement"
+      ],
+      "description": "Investing videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "business-and-finance/finance/personal-finance",
+      "label": "Personal Finance",
+      "level": 3,
+      "parent": "business-and-finance/finance",
+      "aliases": [
+        "PersonalFinance",
+        "Business/Finance/PersonalFinance",
+        "Budgeting"
+      ],
+      "description": "Personal Finance videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "business-and-finance/finance/cryptocurrency",
+      "label": "Cryptocurrency",
+      "level": 3,
+      "parent": "business-and-finance/finance",
+      "aliases": [
+        "Business/Finance/Cryptocurrency",
+        "Bitcoin",
+        "CryptoTrading"
+      ],
+      "description": "Cryptocurrency videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "business-and-finance/finance/stock-market",
+      "label": "Stock Market",
+      "level": 3,
+      "parent": "business-and-finance/finance",
+      "aliases": [
+        "StockMarket",
+        "Business/Finance/StockMarket",
+        "Equities"
+      ],
+      "description": "Stock Market videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "business-and-finance/finance/real-estate-investing",
+      "label": "Real Estate Investing",
+      "level": 3,
+      "parent": "business-and-finance/finance",
+      "aliases": [
+        "RealEstate"
+      ],
+      "description": "Real Estate Investing videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "business-and-finance/marketing",
+      "label": "Marketing",
+      "level": 2,
+      "parent": "business-and-finance",
+      "aliases": [
+        "Business/Marketing"
+      ],
+      "description": "Marketing videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "business-and-finance/marketing/social-media",
+      "label": "Social Media Marketing",
+      "level": 3,
+      "parent": "business-and-finance/marketing",
+      "aliases": [
+        "SocialMedia",
+        "Business/Marketing/SocialMedia"
+      ],
+      "description": "Social Media Marketing videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "business-and-finance/marketing/seo",
+      "label": "SEO",
+      "level": 3,
+      "parent": "business-and-finance/marketing",
+      "aliases": [
+        "Business/Marketing/SEO",
+        "SearchEngineOptimization"
+      ],
+      "description": "SEO videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "business-and-finance/marketing/content-marketing",
+      "label": "Content Marketing",
+      "level": 3,
+      "parent": "business-and-finance/marketing",
+      "aliases": [
+        "ContentMarketing",
+        "Business/Marketing/ContentMarketing",
+        "Copywriting"
+      ],
+      "description": "Content Marketing videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "business-and-finance/marketing/branding-and-ads",
+      "label": "Branding and Ads",
+      "level": 3,
+      "parent": "business-and-finance/marketing",
+      "aliases": [
+        "BrandStrategy",
+        "PaidAds"
+      ],
+      "description": "Branding and Ads videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "business-and-finance/economics",
+      "label": "Economics",
+      "level": 2,
+      "parent": "business-and-finance",
+      "aliases": [
+        "Business/Economics"
+      ],
+      "description": "Economics videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "business-and-finance/economics/macroeconomics",
+      "label": "Macroeconomics",
+      "level": 3,
+      "parent": "business-and-finance/economics",
+      "aliases": [
+        "Business/Economics/Macroeconomics",
+        "MonetaryPolicy"
+      ],
+      "description": "Macroeconomics videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "business-and-finance/economics/microeconomics",
+      "label": "Microeconomics",
+      "level": 3,
+      "parent": "business-and-finance/economics",
+      "aliases": [
+        "Business/Economics/Microeconomics",
+        "MarketDynamics"
+      ],
+      "description": "Microeconomics videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "business-and-finance/economics/global-trade",
+      "label": "Global Trade",
+      "level": 3,
+      "parent": "business-and-finance/economics",
+      "aliases": [
+        "SupplyChain",
+        "Geoeconomics"
+      ],
+      "description": "Global Trade videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "business-and-finance/strategy",
+      "label": "Management and Strategy",
+      "level": 2,
+      "parent": "business-and-finance",
+      "aliases": [
+        "Strategy",
+        "Business/Strategy"
+      ],
+      "description": "Management and Strategy videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "business-and-finance/strategy/corporate-strategy",
+      "label": "Corporate Strategy",
+      "level": 3,
+      "parent": "business-and-finance/strategy",
+      "aliases": [
+        "BusinessCaseStudies"
+      ],
+      "description": "Corporate Strategy videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "business-and-finance/strategy/leadership",
+      "label": "Leadership",
+      "level": 3,
+      "parent": "business-and-finance/strategy",
+      "aliases": [
+        "Business/Leadership",
+        "ExecutiveCoaching"
+      ],
+      "description": "Leadership videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "business-and-finance/strategy/product-management",
+      "label": "Product Management",
+      "level": 3,
+      "parent": "business-and-finance/strategy",
+      "aliases": [
+        "ProductManagement",
+        "Business/ProductManagement"
+      ],
+      "description": "Product Management videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "business-and-finance/strategy/human-resources",
+      "label": "Human Resources",
+      "level": 3,
+      "parent": "business-and-finance/strategy",
+      "aliases": [
+        "HumanResources",
+        "Business/HumanResources",
+        "Recruiting"
+      ],
+      "description": "Human Resources videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "business-and-finance/careers-and-workplace",
+      "label": "Careers and Workplace",
+      "level": 2,
+      "parent": "business-and-finance",
+      "aliases": [
+        "Careers"
+      ],
+      "description": "Careers and Workplace videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "business-and-finance/careers-and-workplace/job-interviews",
+      "label": "Job Interviews",
+      "level": 3,
+      "parent": "business-and-finance/careers-and-workplace",
+      "aliases": [
+        "ResumeTips",
+        "CareerAdvice"
+      ],
+      "description": "Job Interviews videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "business-and-finance/careers-and-workplace/remote-work",
+      "label": "Remote Work",
+      "level": 3,
+      "parent": "business-and-finance/careers-and-workplace",
+      "aliases": [
+        "FutureOfWork"
+      ],
+      "description": "Remote Work videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "music",
+      "label": "Music",
+      "level": 1,
+      "parent": null,
+      "aliases": [
+        "Arts/Music"
+      ],
+      "description": "Musical genres, performance, production, theory, and music history.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "music/music-theory",
+      "label": "Music Theory and Composition",
+      "level": 2,
+      "parent": "music",
+      "aliases": [
+        "MusicTheory",
+        "Arts/Music/MusicTheory",
+        "Songwriting"
+      ],
+      "description": "Music Theory and Composition videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "music/music-theory/harmony-and-counterpoint",
+      "label": "Harmony and Counterpoint",
+      "level": 3,
+      "parent": "music/music-theory",
+      "aliases": [
+        "ChordProgressions"
+      ],
+      "description": "Harmony and Counterpoint videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "music/music-theory/rhythm-and-ear-training",
+      "label": "Rhythm and Ear Training",
+      "level": 3,
+      "parent": "music/music-theory",
+      "aliases": [
+        "EarTraining"
+      ],
+      "description": "Rhythm and Ear Training videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "music/music-theory/orchestration-and-arranging",
+      "label": "Orchestration and Arranging",
+      "level": 3,
+      "parent": "music/music-theory",
+      "aliases": [
+        "Arranging"
+      ],
+      "description": "Orchestration and Arranging videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "music/production",
+      "label": "Music Production",
+      "level": 2,
+      "parent": "music",
+      "aliases": [
+        "Production",
+        "Arts/Music/Production",
+        "AudioEngineering"
+      ],
+      "description": "Music Production videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "music/production/mixing-and-mastering",
+      "label": "Mixing and Mastering",
+      "level": 3,
+      "parent": "music/production",
+      "aliases": [
+        "SoundMixing"
+      ],
+      "description": "Mixing and Mastering videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "music/production/beatmaking-and-sampling",
+      "label": "Beatmaking and Sampling",
+      "level": 3,
+      "parent": "music/production",
+      "aliases": [
+        "DAW",
+        "Synthesizers"
+      ],
+      "description": "Beatmaking and Sampling videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "music/production/sound-design",
+      "label": "Sound Design",
+      "level": 3,
+      "parent": "music/production",
+      "aliases": [
+        "SoundDesign"
+      ],
+      "description": "Sound Design videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "music/instruments",
+      "label": "Instruments",
+      "level": 2,
+      "parent": "music",
+      "aliases": [
+        "Arts/Music/Instruments"
+      ],
+      "description": "Instruments videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "music/instruments/guitar-and-bass",
+      "label": "Guitar and Bass",
+      "level": 3,
+      "parent": "music/instruments",
+      "aliases": [
+        "Guitar",
+        "BassGuitar"
+      ],
+      "description": "Guitar and Bass videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "music/instruments/piano-and-keyboards",
+      "label": "Piano and Keyboards",
+      "level": 3,
+      "parent": "music/instruments",
+      "aliases": [
+        "Piano"
+      ],
+      "description": "Piano and Keyboards videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "music/instruments/drums-and-percussion",
+      "label": "Drums and Percussion",
+      "level": 3,
+      "parent": "music/instruments",
+      "aliases": [
+        "Drums"
+      ],
+      "description": "Drums and Percussion videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "music/instruments/strings-and-winds",
+      "label": "Strings and Winds",
+      "level": 3,
+      "parent": "music/instruments",
+      "aliases": [
+        "Violin",
+        "Saxophone"
+      ],
+      "description": "Strings and Winds videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "music/instruments/vocals-and-singing",
+      "label": "Vocals and Singing",
+      "level": 3,
+      "parent": "music/instruments",
+      "aliases": [
+        "VocalCoaching"
+      ],
+      "description": "Vocals and Singing videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "music/music-history",
+      "label": "Music History and Criticism",
+      "level": 2,
+      "parent": "music",
+      "aliases": [
+        "MusicHistory",
+        "Arts/Music/MusicHistory"
+      ],
+      "description": "Music History and Criticism videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "music/music-history/album-reviews",
+      "label": "Album Reviews",
+      "level": 3,
+      "parent": "music/music-history",
+      "aliases": [
+        "MusicCriticism"
+      ],
+      "description": "Album Reviews videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "music/music-history/artist-retrospectives",
+      "label": "Artist Retrospectives",
+      "level": 3,
+      "parent": "music/music-history",
+      "aliases": [
+        "BandHistory"
+      ],
+      "description": "Artist Retrospectives videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "music/pop-and-rock",
+      "label": "Pop, Rock and Indie",
+      "level": 2,
+      "parent": "music",
+      "aliases": [],
+      "description": "Pop, Rock and Indie videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "music/pop-and-rock/pop-music",
+      "label": "Pop Music",
+      "level": 3,
+      "parent": "music/pop-and-rock",
+      "aliases": [
+        "KPop",
+        "SynthPop"
+      ],
+      "description": "Pop Music videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "music/pop-and-rock/rock-and-metal",
+      "label": "Rock and Metal",
+      "level": 3,
+      "parent": "music/pop-and-rock",
+      "aliases": [
+        "AlternativeRock",
+        "HeavyMetal"
+      ],
+      "description": "Rock and Metal videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "music/pop-and-rock/indie-and-folk",
+      "label": "Indie and Folk",
+      "level": 3,
+      "parent": "music/pop-and-rock",
+      "aliases": [
+        "IndieMusic"
+      ],
+      "description": "Indie and Folk videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "music/hip-hop-and-electronic",
+      "label": "Hip-Hop, Electronic and Jazz",
+      "level": 2,
+      "parent": "music",
+      "aliases": [],
+      "description": "Hip-Hop, Electronic and Jazz videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "music/hip-hop-and-electronic/hip-hop-and-r-and-b",
+      "label": "Hip-Hop and R&B",
+      "level": 3,
+      "parent": "music/hip-hop-and-electronic",
+      "aliases": [
+        "Rap",
+        "RnB"
+      ],
+      "description": "Hip-Hop and R&B videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "music/hip-hop-and-electronic/electronic-and-edm",
+      "label": "Electronic and EDM",
+      "level": 3,
+      "parent": "music/hip-hop-and-electronic",
+      "aliases": [
+        "HouseMusic",
+        "Techno",
+        "AmbientMusic"
+      ],
+      "description": "Electronic and EDM videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "music/hip-hop-and-electronic/jazz-blues-and-classical",
+      "label": "Jazz, Blues and Classical",
+      "level": 3,
+      "parent": "music/hip-hop-and-electronic",
+      "aliases": [
+        "Jazz",
+        "ClassicalMusic",
+        "LoFi"
+      ],
+      "description": "Jazz, Blues and Classical videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "gaming",
+      "label": "Gaming",
+      "level": 1,
+      "parent": null,
+      "aliases": [
+        "Entertainment/Gaming",
+        "VideoGames"
+      ],
+      "description": "Video games, esports, tabletop gaming, walkthroughs, and game creation.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "gaming/esports",
+      "label": "Esports and Competitive",
+      "level": 2,
+      "parent": "gaming",
+      "aliases": [
+        "Esports",
+        "Entertainment/Gaming/Esports"
+      ],
+      "description": "Esports and Competitive videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "gaming/esports/moba-and-strategy-tournaments",
+      "label": "MOBA and Strategy Tournaments",
+      "level": 3,
+      "parent": "gaming/esports",
+      "aliases": [
+        "ProGaming"
+      ],
+      "description": "MOBA and Strategy Tournaments videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "gaming/esports/competitive-shooters",
+      "label": "Competitive Shooters",
+      "level": 3,
+      "parent": "gaming/esports",
+      "aliases": [
+        "FPSEsports"
+      ],
+      "description": "Competitive Shooters videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "gaming/esports/fighting-game-community",
+      "label": "Fighting Game Community",
+      "level": 3,
+      "parent": "gaming/esports",
+      "aliases": [
+        "FGC"
+      ],
+      "description": "Fighting Game Community videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "gaming/game-review",
+      "label": "Game Reviews and Critique",
+      "level": 2,
+      "parent": "gaming",
+      "aliases": [
+        "GameReview",
+        "Entertainment/Gaming/GameReview"
+      ],
+      "description": "Game Reviews and Critique videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "gaming/game-review/video-game-essays",
+      "label": "Video Game Essays",
+      "level": 3,
+      "parent": "gaming/game-review",
+      "aliases": [
+        "GameCritique"
+      ],
+      "description": "Video Game Essays videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "gaming/game-review/retro-gaming",
+      "label": "Retro Gaming",
+      "level": 3,
+      "parent": "gaming/game-review",
+      "aliases": [
+        "RetroGames",
+        "GamePreservation"
+      ],
+      "description": "Retro Gaming videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "gaming/game-review/gaming-news",
+      "label": "Gaming News",
+      "level": 3,
+      "parent": "gaming/game-review",
+      "aliases": [
+        "GameReleases"
+      ],
+      "description": "Gaming News videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "gaming/game-development",
+      "label": "Game Development",
+      "level": 2,
+      "parent": "gaming",
+      "aliases": [
+        "GameDevelopment",
+        "Entertainment/Gaming/GameDevelopment",
+        "GameDev"
+      ],
+      "description": "Game Development videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "gaming/game-development/game-engines",
+      "label": "Game Engines",
+      "level": 3,
+      "parent": "gaming/game-development",
+      "aliases": [
+        "Unity",
+        "UnrealEngine",
+        "Godot"
+      ],
+      "description": "Game Engines videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "gaming/game-development/game-design-and-level-design",
+      "label": "Game Design and Level Design",
+      "level": 3,
+      "parent": "gaming/game-development",
+      "aliases": [
+        "GameDesign"
+      ],
+      "description": "Game Design and Level Design videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "gaming/game-development/indie-game-devlogs",
+      "label": "Indie Game Devlogs",
+      "level": 3,
+      "parent": "gaming/game-development",
+      "aliases": [
+        "Devlogs"
+      ],
+      "description": "Indie Game Devlogs videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "gaming/gameplay-walkthrough",
+      "label": "Gameplay and Walkthroughs",
+      "level": 2,
+      "parent": "gaming",
+      "aliases": [
+        "GameplayWalkthrough",
+        "Entertainment/Gaming/GameplayWalkthrough",
+        "LetsPlay"
+      ],
+      "description": "Gameplay and Walkthroughs videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "gaming/gameplay-walkthrough/speedrunning",
+      "label": "Speedrunning",
+      "level": 3,
+      "parent": "gaming/gameplay-walkthrough",
+      "aliases": [
+        "Speedruns"
+      ],
+      "description": "Speedrunning videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "gaming/gameplay-walkthrough/full-playthroughs",
+      "label": "Full Playthroughs",
+      "level": 3,
+      "parent": "gaming/gameplay-walkthrough",
+      "aliases": [
+        "Walkthroughs"
+      ],
+      "description": "Full Playthroughs videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "gaming/gameplay-walkthrough/challenge-runs-and-mods",
+      "label": "Challenge Runs and Mods",
+      "level": 3,
+      "parent": "gaming/gameplay-walkthrough",
+      "aliases": [
+        "GameMods"
+      ],
+      "description": "Challenge Runs and Mods videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "gaming/action-and-rpg",
+      "label": "Action, RPG and Adventure",
+      "level": 2,
+      "parent": "gaming",
+      "aliases": [],
+      "description": "Action, RPG and Adventure videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "gaming/action-and-rpg/role-playing-games",
+      "label": "Role-Playing Games",
+      "level": 3,
+      "parent": "gaming/action-and-rpg",
+      "aliases": [
+        "RPG",
+        "JRPG",
+        "Soulsborne"
+      ],
+      "description": "Role-Playing Games videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "gaming/action-and-rpg/action-and-open-world",
+      "label": "Action and Open World",
+      "level": 3,
+      "parent": "gaming/action-and-rpg",
+      "aliases": [
+        "OpenWorldGames"
+      ],
+      "description": "Action and Open World videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "gaming/action-and-rpg/horror-and-survival-games",
+      "label": "Horror and Survival Games",
+      "level": 3,
+      "parent": "gaming/action-and-rpg",
+      "aliases": [
+        "SurvivalHorror"
+      ],
+      "description": "Horror and Survival Games videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "gaming/strategy-and-tabletop",
+      "label": "Simulation, Strategy and Tabletop",
+      "level": 2,
+      "parent": "gaming",
+      "aliases": [],
+      "description": "Simulation, Strategy and Tabletop videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "gaming/strategy-and-tabletop/strategy-and-4x-games",
+      "label": "Strategy and 4X Games",
+      "level": 3,
+      "parent": "gaming/strategy-and-tabletop",
+      "aliases": [
+        "RTS",
+        "GrandStrategy"
+      ],
+      "description": "Strategy and 4X Games videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "gaming/strategy-and-tabletop/sandbox-and-simulation",
+      "label": "Sandbox and Simulation",
+      "level": 3,
+      "parent": "gaming/strategy-and-tabletop",
+      "aliases": [
+        "Minecraft",
+        "SimGames"
+      ],
+      "description": "Sandbox and Simulation videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "gaming/strategy-and-tabletop/tabletop-and-board-games",
+      "label": "Tabletop and Board Games",
+      "level": 3,
+      "parent": "gaming/strategy-and-tabletop",
+      "aliases": [
+        "BoardGames",
+        "DnD",
+        "TCG"
+      ],
+      "description": "Tabletop and Board Games videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "entertainment",
+      "label": "Entertainment",
+      "level": 1,
+      "parent": null,
+      "aliases": [],
+      "description": "Film, television, comedy, pop culture, podcasts, and online media.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "entertainment/film",
+      "label": "Film and Cinema",
+      "level": 2,
+      "parent": "entertainment",
+      "aliases": [
+        "Film",
+        "Arts/Film",
+        "Movies"
+      ],
+      "description": "Film and Cinema videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "entertainment/film/cinematography",
+      "label": "Cinematography",
+      "level": 3,
+      "parent": "entertainment/film",
+      "aliases": [
+        "Arts/Film/Cinematography",
+        "Filmmaking"
+      ],
+      "description": "Cinematography videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "entertainment/film/film-review",
+      "label": "Film Reviews and Analysis",
+      "level": 3,
+      "parent": "entertainment/film",
+      "aliases": [
+        "FilmReview",
+        "Arts/Film/FilmReview",
+        "MovieReviews"
+      ],
+      "description": "Film Reviews and Analysis videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "entertainment/film/documentary",
+      "label": "Documentaries",
+      "level": 3,
+      "parent": "entertainment/film",
+      "aliases": [
+        "Documentary",
+        "Arts/Film/Documentary"
+      ],
+      "description": "Documentaries videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "entertainment/film/animation-and-vfx",
+      "label": "Animation and VFX",
+      "level": 3,
+      "parent": "entertainment/film",
+      "aliases": [
+        "VisualEffects",
+        "CGI"
+      ],
+      "description": "Animation and VFX videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "entertainment/tv-and-streaming",
+      "label": "Television and Streaming",
+      "level": 2,
+      "parent": "entertainment",
+      "aliases": [
+        "Television",
+        "TVShows"
+      ],
+      "description": "Television and Streaming videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "entertainment/tv-and-streaming/tv-recaps-and-theories",
+      "label": "TV Recaps and Theories",
+      "level": 3,
+      "parent": "entertainment/tv-and-streaming",
+      "aliases": [
+        "SeriesAnalysis"
+      ],
+      "description": "TV Recaps and Theories videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "entertainment/tv-and-streaming/anime-and-manga",
+      "label": "Anime and Manga",
+      "level": 3,
+      "parent": "entertainment/tv-and-streaming",
+      "aliases": [
+        "Anime",
+        "Manga"
+      ],
+      "description": "Anime and Manga videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "entertainment/tv-and-streaming/reality-tv-and-game-shows",
+      "label": "Reality TV and Game Shows",
+      "level": 3,
+      "parent": "entertainment/tv-and-streaming",
+      "aliases": [
+        "RealityTV"
+      ],
+      "description": "Reality TV and Game Shows videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "entertainment/humor",
+      "label": "Comedy and Humor",
+      "level": 2,
+      "parent": "entertainment",
+      "aliases": [
+        "Humor",
+        "Entertainment/Humor",
+        "Comedy"
+      ],
+      "description": "Comedy and Humor videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "entertainment/humor/stand-up-comedy",
+      "label": "Stand-Up Comedy",
+      "level": 3,
+      "parent": "entertainment/humor",
+      "aliases": [
+        "StandUp"
+      ],
+      "description": "Stand-Up Comedy videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "entertainment/humor/sketches-and-improv",
+      "label": "Sketches and Improv",
+      "level": 3,
+      "parent": "entertainment/humor",
+      "aliases": [
+        "SketchComedy",
+        "Parody"
+      ],
+      "description": "Sketches and Improv videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "entertainment/humor/satire-and-memes",
+      "label": "Satire and Memes",
+      "level": 3,
+      "parent": "entertainment/humor",
+      "aliases": [
+        "InternetHumor"
+      ],
+      "description": "Satire and Memes videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "entertainment/pop-culture",
+      "label": "Pop Culture and Celebrity",
+      "level": 2,
+      "parent": "entertainment",
+      "aliases": [
+        "PopCulture",
+        "Entertainment/PopCulture",
+        "Celebrity"
+      ],
+      "description": "Pop Culture and Celebrity videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "entertainment/pop-culture/celebrity-news-and-drama",
+      "label": "Celebrity News and Drama",
+      "level": 3,
+      "parent": "entertainment/pop-culture",
+      "aliases": [
+        "EntertainmentNews"
+      ],
+      "description": "Celebrity News and Drama videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "entertainment/pop-culture/internet-culture-and-lore",
+      "label": "Internet Culture and Lore",
+      "level": 3,
+      "parent": "entertainment/pop-culture",
+      "aliases": [
+        "CreatorDrama",
+        "MediaCommentary"
+      ],
+      "description": "Internet Culture and Lore videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "entertainment/pop-culture/comics-and-fandom",
+      "label": "Comics and Fandom",
+      "level": 3,
+      "parent": "entertainment/pop-culture",
+      "aliases": [
+        "Superheroes",
+        "SciFiFandom"
+      ],
+      "description": "Comics and Fandom videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "entertainment/podcast",
+      "label": "Podcasts and Talk Shows",
+      "level": 2,
+      "parent": "entertainment",
+      "aliases": [
+        "Podcast",
+        "Entertainment/Podcast",
+        "Podcasts"
+      ],
+      "description": "Podcasts and Talk Shows videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "entertainment/podcast/long-form-interviews",
+      "label": "Long-Form Interviews",
+      "level": 3,
+      "parent": "entertainment/podcast",
+      "aliases": [
+        "TalkShows"
+      ],
+      "description": "Long-Form Interviews videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "entertainment/podcast/storytelling-podcasts",
+      "label": "Storytelling Podcasts",
+      "level": 3,
+      "parent": "entertainment/podcast",
+      "aliases": [
+        "TrueCrimePodcast"
+      ],
+      "description": "Storytelling Podcasts videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "entertainment/podcast/culture-and-comedy-podcasts",
+      "label": "Culture and Comedy Podcasts",
+      "level": 3,
+      "parent": "entertainment/podcast",
+      "aliases": [
+        "ChatPodcasts"
+      ],
+      "description": "Culture and Comedy Podcasts videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "entertainment/formats-and-streams",
+      "label": "Live Formats and Shorts",
+      "level": 2,
+      "parent": "entertainment",
+      "aliases": [
+        "Other"
+      ],
+      "description": "Live Formats and Shorts videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "entertainment/formats-and-streams/shortform",
+      "label": "Shortform Video",
+      "level": 3,
+      "parent": "entertainment/formats-and-streams",
+      "aliases": [
+        "Shortform",
+        "Other/Shortform"
+      ],
+      "description": "Shortform Video videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "entertainment/formats-and-streams/livestream",
+      "label": "Live Streams",
+      "level": 3,
+      "parent": "entertainment/formats-and-streams",
+      "aliases": [
+        "LiveStream",
+        "Other/LiveStream"
+      ],
+      "description": "Live Streams videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "entertainment/formats-and-streams/uncategorized",
+      "label": "Uncategorized Media",
+      "level": 3,
+      "parent": "entertainment/formats-and-streams",
+      "aliases": [
+        "Uncategorized",
+        "Other/Uncategorized",
+        "Miscellaneous",
+        "Other/Miscellaneous"
+      ],
+      "description": "Uncategorized Media videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "arts-and-culture",
+      "label": "Arts and Culture",
+      "level": 1,
+      "parent": null,
+      "aliases": [
+        "Arts"
+      ],
+      "description": "Visual arts, design, photography, literature, history, philosophy, and religion.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "arts-and-culture/visual-arts",
+      "label": "Visual Arts",
+      "level": 2,
+      "parent": "arts-and-culture",
+      "aliases": [
+        "VisualArts",
+        "Arts/VisualArts"
+      ],
+      "description": "Visual Arts videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "arts-and-culture/visual-arts/painting",
+      "label": "Painting and Drawing",
+      "level": 3,
+      "parent": "arts-and-culture/visual-arts",
+      "aliases": [
+        "Painting",
+        "Arts/VisualArts/Painting",
+        "Illustration"
+      ],
+      "description": "Painting and Drawing videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "arts-and-culture/visual-arts/sculpture",
+      "label": "Sculpture",
+      "level": 3,
+      "parent": "arts-and-culture/visual-arts",
+      "aliases": [
+        "Arts/VisualArts/Sculpture",
+        "Ceramics"
+      ],
+      "description": "Sculpture videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "arts-and-culture/visual-arts/digital-art",
+      "label": "Digital Art",
+      "level": 3,
+      "parent": "arts-and-culture/visual-arts",
+      "aliases": [
+        "DigitalArt",
+        "Arts/VisualArts/DigitalArt",
+        "3DArt",
+        "ConceptArt"
+      ],
+      "description": "Digital Art videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "arts-and-culture/design",
+      "label": "Design",
+      "level": 2,
+      "parent": "arts-and-culture",
+      "aliases": [
+        "Arts/Design"
+      ],
+      "description": "Design videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "arts-and-culture/design/graphic-design",
+      "label": "Graphic Design",
+      "level": 3,
+      "parent": "arts-and-culture/design",
+      "aliases": [
+        "GraphicDesign",
+        "Arts/Design/GraphicDesign",
+        "Typography"
+      ],
+      "description": "Graphic Design videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "arts-and-culture/design/ux-design",
+      "label": "UX and Product Design",
+      "level": 3,
+      "parent": "arts-and-culture/design",
+      "aliases": [
+        "UXDesign",
+        "Arts/Design/UXDesign",
+        "UIDesign"
+      ],
+      "description": "UX and Product Design videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "arts-and-culture/design/architecture",
+      "label": "Architecture",
+      "level": 3,
+      "parent": "arts-and-culture/design",
+      "aliases": [
+        "Arts/Design/Architecture",
+        "UrbanDesign"
+      ],
+      "description": "Architecture videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "arts-and-culture/design/industrial-design",
+      "label": "Industrial Design",
+      "level": 3,
+      "parent": "arts-and-culture/design",
+      "aliases": [
+        "ProductDesign"
+      ],
+      "description": "Industrial Design videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "arts-and-culture/photography",
+      "label": "Photography",
+      "level": 2,
+      "parent": "arts-and-culture",
+      "aliases": [
+        "Arts/Photography"
+      ],
+      "description": "Photography videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "arts-and-culture/photography/camera-gear-and-lenses",
+      "label": "Camera Gear and Lenses",
+      "level": 3,
+      "parent": "arts-and-culture/photography",
+      "aliases": [
+        "CameraReviews"
+      ],
+      "description": "Camera Gear and Lenses videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "arts-and-culture/photography/photo-editing-and-color",
+      "label": "Photo Editing and Color",
+      "level": 3,
+      "parent": "arts-and-culture/photography",
+      "aliases": [
+        "Lightroom",
+        "PhotoRetouching"
+      ],
+      "description": "Photo Editing and Color videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "arts-and-culture/photography/street-and-landscape-photography",
+      "label": "Street and Landscape Photography",
+      "level": 3,
+      "parent": "arts-and-culture/photography",
+      "aliases": [
+        "StreetPhotography"
+      ],
+      "description": "Street and Landscape Photography videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "arts-and-culture/literature",
+      "label": "Literature and Books",
+      "level": 2,
+      "parent": "arts-and-culture",
+      "aliases": [
+        "Literature",
+        "Arts/Literature",
+        "Books"
+      ],
+      "description": "Literature and Books videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "arts-and-culture/literature/book-reviews-and-booktube",
+      "label": "Book Reviews and BookTube",
+      "level": 3,
+      "parent": "arts-and-culture/literature",
+      "aliases": [
+        "BookReviews"
+      ],
+      "description": "Book Reviews and BookTube videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "arts-and-culture/literature/creative-writing",
+      "label": "Creative Writing",
+      "level": 3,
+      "parent": "arts-and-culture/literature",
+      "aliases": [
+        "Worldbuilding",
+        "Poetry"
+      ],
+      "description": "Creative Writing videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "arts-and-culture/literature/literary-analysis",
+      "label": "Literary Analysis",
+      "level": 3,
+      "parent": "arts-and-culture/literature",
+      "aliases": [
+        "Classics"
+      ],
+      "description": "Literary Analysis videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "arts-and-culture/performing-arts",
+      "label": "Performing Arts",
+      "level": 2,
+      "parent": "arts-and-culture",
+      "aliases": [
+        "PerformingArts",
+        "Arts/PerformingArts"
+      ],
+      "description": "Performing Arts videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "arts-and-culture/performing-arts/theatre",
+      "label": "Theatre and Musicals",
+      "level": 3,
+      "parent": "arts-and-culture/performing-arts",
+      "aliases": [
+        "Theatre",
+        "Arts/PerformingArts/Theatre",
+        "Broadway"
+      ],
+      "description": "Theatre and Musicals videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "arts-and-culture/performing-arts/dance",
+      "label": "Dance and Choreography",
+      "level": 3,
+      "parent": "arts-and-culture/performing-arts",
+      "aliases": [
+        "Dance",
+        "Arts/PerformingArts/Dance"
+      ],
+      "description": "Dance and Choreography videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "arts-and-culture/history",
+      "label": "History",
+      "level": 2,
+      "parent": "arts-and-culture",
+      "aliases": [
+        "Arts/History"
+      ],
+      "description": "History videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "arts-and-culture/history/ancient-history",
+      "label": "Ancient History",
+      "level": 3,
+      "parent": "arts-and-culture/history",
+      "aliases": [
+        "AncientHistory",
+        "Arts/History/AncientHistory",
+        "Archaeology"
+      ],
+      "description": "Ancient History videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "arts-and-culture/history/modern-history",
+      "label": "Modern History",
+      "level": 3,
+      "parent": "arts-and-culture/history",
+      "aliases": [
+        "ModernHistory",
+        "Arts/History/ModernHistory",
+        "MilitaryHistory"
+      ],
+      "description": "Modern History videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "arts-and-culture/history/art-history",
+      "label": "Art History",
+      "level": 3,
+      "parent": "arts-and-culture/history",
+      "aliases": [
+        "ArtHistory",
+        "Arts/History/ArtHistory"
+      ],
+      "description": "Art History videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "arts-and-culture/philosophy",
+      "label": "Philosophy and Religion",
+      "level": 2,
+      "parent": "arts-and-culture",
+      "aliases": [
+        "Philosophy",
+        "Education/Philosophy"
+      ],
+      "description": "Philosophy and Religion videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "arts-and-culture/philosophy/ethics-and-moral-philosophy",
+      "label": "Ethics and Moral Philosophy",
+      "level": 3,
+      "parent": "arts-and-culture/philosophy",
+      "aliases": [
+        "Stoicism",
+        "Existentialism"
+      ],
+      "description": "Ethics and Moral Philosophy videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "arts-and-culture/philosophy/epistemology-and-logic",
+      "label": "Epistemology and Logic",
+      "level": 3,
+      "parent": "arts-and-culture/philosophy",
+      "aliases": [
+        "CriticalThinking"
+      ],
+      "description": "Epistemology and Logic videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "arts-and-culture/philosophy/religion-and-theology",
+      "label": "Religion and Theology",
+      "level": 3,
+      "parent": "arts-and-culture/philosophy",
+      "aliases": [
+        "ComparativeReligion",
+        "Spirituality",
+        "Mythology"
+      ],
+      "description": "Religion and Theology videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "news-and-politics",
+      "label": "News and Politics",
+      "level": 1,
+      "parent": null,
+      "aliases": [
+        "Politics",
+        "News"
+      ],
+      "description": "Current events, geopolitics, public policy, law, and civic activism.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "news-and-politics/international-relations",
+      "label": "International Relations",
+      "level": 2,
+      "parent": "news-and-politics",
+      "aliases": [
+        "InternationalRelations",
+        "Politics/InternationalRelations",
+        "Geopolitics"
+      ],
+      "description": "International Relations videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "news-and-politics/international-relations/diplomacy-and-treaties",
+      "label": "Diplomacy and Treaties",
+      "level": 3,
+      "parent": "news-and-politics/international-relations",
+      "aliases": [
+        "ForeignPolicy"
+      ],
+      "description": "Diplomacy and Treaties videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "news-and-politics/international-relations/global-conflicts-and-defense",
+      "label": "Global Conflicts and Defense",
+      "level": 3,
+      "parent": "news-and-politics/international-relations",
+      "aliases": [
+        "SecurityStudies"
+      ],
+      "description": "Global Conflicts and Defense videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "news-and-politics/international-relations/regional-affairs",
+      "label": "Regional Affairs",
+      "level": 3,
+      "parent": "news-and-politics/international-relations",
+      "aliases": [
+        "Regional",
+        "Other/Regional",
+        "WorldNews"
+      ],
+      "description": "Regional Affairs videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "news-and-politics/policy",
+      "label": "Public Policy and Governance",
+      "level": 2,
+      "parent": "news-and-politics",
+      "aliases": [
+        "Policy",
+        "Politics/Policy"
+      ],
+      "description": "Public Policy and Governance videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "news-and-politics/policy/domestic-policy-and-legislation",
+      "label": "Domestic Policy and Legislation",
+      "level": 3,
+      "parent": "news-and-politics/policy",
+      "aliases": [
+        "GovernmentPolicy"
+      ],
+      "description": "Domestic Policy and Legislation videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "news-and-politics/policy/urban-planning-and-transit",
+      "label": "Urban Planning and Transit",
+      "level": 3,
+      "parent": "news-and-politics/policy",
+      "aliases": [
+        "Urbanism",
+        "PublicTransit"
+      ],
+      "description": "Urban Planning and Transit videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "news-and-politics/policy/healthcare-and-social-policy",
+      "label": "Healthcare and Social Policy",
+      "level": 3,
+      "parent": "news-and-politics/policy",
+      "aliases": [
+        "SocialPolicy"
+      ],
+      "description": "Healthcare and Social Policy videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "news-and-politics/activism",
+      "label": "Activism and Social Movements",
+      "level": 2,
+      "parent": "news-and-politics",
+      "aliases": [
+        "Activism",
+        "Politics/Activism"
+      ],
+      "description": "Activism and Social Movements videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "news-and-politics/activism/civil-rights-and-justice",
+      "label": "Civil Rights and Justice",
+      "level": 3,
+      "parent": "news-and-politics/activism",
+      "aliases": [
+        "SocialJustice",
+        "HumanRights"
+      ],
+      "description": "Civil Rights and Justice videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "news-and-politics/activism/labor-and-community-organizing",
+      "label": "Labor and Community Organizing",
+      "level": 3,
+      "parent": "news-and-politics/activism",
+      "aliases": [
+        "LaborUnions"
+      ],
+      "description": "Labor and Community Organizing videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "news-and-politics/political-philosophy",
+      "label": "Political Philosophy and Theory",
+      "level": 2,
+      "parent": "news-and-politics",
+      "aliases": [
+        "PoliticalPhilosophy",
+        "Politics/PoliticalPhilosophy"
+      ],
+      "description": "Political Philosophy and Theory videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "news-and-politics/political-philosophy/democratic-theory",
+      "label": "Democratic Theory",
+      "level": 3,
+      "parent": "news-and-politics/political-philosophy",
+      "aliases": [
+        "CivicTheory"
+      ],
+      "description": "Democratic Theory videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "news-and-politics/political-philosophy/ideologies-and-political-history",
+      "label": "Ideologies and Political History",
+      "level": 3,
+      "parent": "news-and-politics/political-philosophy",
+      "aliases": [
+        "PoliticalTheory"
+      ],
+      "description": "Ideologies and Political History videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "news-and-politics/elections",
+      "label": "Elections and Campaigns",
+      "level": 2,
+      "parent": "news-and-politics",
+      "aliases": [],
+      "description": "Elections and Campaigns videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "news-and-politics/elections/polling-and-electoral-analysis",
+      "label": "Polling and Electoral Analysis",
+      "level": 3,
+      "parent": "news-and-politics/elections",
+      "aliases": [
+        "ElectionCoverage"
+      ],
+      "description": "Polling and Electoral Analysis videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "news-and-politics/elections/debates-and-political-commentary",
+      "label": "Debates and Political Commentary",
+      "level": 3,
+      "parent": "news-and-politics/elections",
+      "aliases": [
+        "PoliticalCommentary"
+      ],
+      "description": "Debates and Political Commentary videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "news-and-politics/law-and-journalism",
+      "label": "Law and Journalism",
+      "level": 2,
+      "parent": "news-and-politics",
+      "aliases": [],
+      "description": "Law and Journalism videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "news-and-politics/law-and-journalism/legal-analysis-and-courts",
+      "label": "Legal Analysis and Courts",
+      "level": 3,
+      "parent": "news-and-politics/law-and-journalism",
+      "aliases": [
+        "LawTube",
+        "ConstitutionalLaw"
+      ],
+      "description": "Legal Analysis and Courts videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "news-and-politics/law-and-journalism/investigative-journalism",
+      "label": "Investigative Journalism",
+      "level": 3,
+      "parent": "news-and-politics/law-and-journalism",
+      "aliases": [
+        "MediaLiteracy",
+        "BreakingNews"
+      ],
+      "description": "Investigative Journalism videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "sports",
+      "label": "Sports",
+      "level": 1,
+      "parent": null,
+      "aliases": [
+        "Entertainment/Sports"
+      ],
+      "description": "Team sports, athletics, combat sports, motorsports, and outdoor recreation.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "sports/football",
+      "label": "Football",
+      "level": 2,
+      "parent": "sports",
+      "aliases": [
+        "Entertainment/Sports/Football",
+        "AmericanFootball",
+        "NFL"
+      ],
+      "description": "Football videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "sports/football/nfl-and-pro-football",
+      "label": "NFL and Pro Football",
+      "level": 3,
+      "parent": "sports/football",
+      "aliases": [
+        "ProFootball"
+      ],
+      "description": "NFL and Pro Football videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "sports/football/college-football",
+      "label": "College Football",
+      "level": 3,
+      "parent": "sports/football",
+      "aliases": [
+        "CFB"
+      ],
+      "description": "College Football videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "sports/football/football-film-breakdown",
+      "label": "Football Film Breakdown",
+      "level": 3,
+      "parent": "sports/football",
+      "aliases": [
+        "GridironStrategy"
+      ],
+      "description": "Football Film Breakdown videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "sports/basketball",
+      "label": "Basketball",
+      "level": 2,
+      "parent": "sports",
+      "aliases": [
+        "Entertainment/Sports/Basketball",
+        "NBA"
+      ],
+      "description": "Basketball videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "sports/basketball/nba-and-pro-basketball",
+      "label": "NBA and Pro Basketball",
+      "level": 3,
+      "parent": "sports/basketball",
+      "aliases": [
+        "BasketballHighlights"
+      ],
+      "description": "NBA and Pro Basketball videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "sports/basketball/basketball-analytics-and-tactics",
+      "label": "Basketball Analytics and Tactics",
+      "level": 3,
+      "parent": "sports/basketball",
+      "aliases": [
+        "HoopsAnalysis"
+      ],
+      "description": "Basketball Analytics and Tactics videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "sports/basketball/streetball-and-skills",
+      "label": "Streetball and Skills",
+      "level": 3,
+      "parent": "sports/basketball",
+      "aliases": [
+        "BasketballTraining"
+      ],
+      "description": "Streetball and Skills videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "sports/soccer",
+      "label": "Soccer",
+      "level": 2,
+      "parent": "sports",
+      "aliases": [
+        "Entertainment/Sports/Soccer",
+        "AssociationFootball"
+      ],
+      "description": "Soccer videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "sports/soccer/european-leagues-and-champions-league",
+      "label": "European Leagues and Champions League",
+      "level": 3,
+      "parent": "sports/soccer",
+      "aliases": [
+        "PremierLeague",
+        "UCL"
+      ],
+      "description": "European Leagues and Champions League videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "sports/soccer/international-tournaments",
+      "label": "International Tournaments",
+      "level": 3,
+      "parent": "sports/soccer",
+      "aliases": [
+        "WorldCup"
+      ],
+      "description": "International Tournaments videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "sports/soccer/soccer-tactics-and-transfers",
+      "label": "Soccer Tactics and Transfers",
+      "level": 3,
+      "parent": "sports/soccer",
+      "aliases": [
+        "FootballTactics"
+      ],
+      "description": "Soccer Tactics and Transfers videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "sports/martial-arts",
+      "label": "Combat Sports and Martial Arts",
+      "level": 2,
+      "parent": "sports",
+      "aliases": [
+        "MartialArts",
+        "Entertainment/Sports/MartialArts",
+        "MMA"
+      ],
+      "description": "Combat Sports and Martial Arts videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "sports/martial-arts/mixed-martial-arts",
+      "label": "Mixed Martial Arts",
+      "level": 3,
+      "parent": "sports/martial-arts",
+      "aliases": [
+        "UFC"
+      ],
+      "description": "Mixed Martial Arts videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "sports/martial-arts/boxing",
+      "label": "Boxing",
+      "level": 3,
+      "parent": "sports/martial-arts",
+      "aliases": [
+        "ProBoxing"
+      ],
+      "description": "Boxing videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "sports/martial-arts/grappling-and-traditional-martial-arts",
+      "label": "Grappling and Traditional Martial Arts",
+      "level": 3,
+      "parent": "sports/martial-arts",
+      "aliases": [
+        "BJJ",
+        "Judo",
+        "Karate"
+      ],
+      "description": "Grappling and Traditional Martial Arts videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "sports/racquet-and-bat-sports",
+      "label": "Racquet, Bat and Precision Sports",
+      "level": 2,
+      "parent": "sports",
+      "aliases": [],
+      "description": "Racquet, Bat and Precision Sports videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "sports/racquet-and-bat-sports/baseball-and-cricket",
+      "label": "Baseball and Cricket",
+      "level": 3,
+      "parent": "sports/racquet-and-bat-sports",
+      "aliases": [
+        "MLB",
+        "Cricket"
+      ],
+      "description": "Baseball and Cricket videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "sports/racquet-and-bat-sports/tennis-and-pickleball",
+      "label": "Tennis and Pickleball",
+      "level": 3,
+      "parent": "sports/racquet-and-bat-sports",
+      "aliases": [
+        "Tennis",
+        "Badminton"
+      ],
+      "description": "Tennis and Pickleball videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "sports/racquet-and-bat-sports/golf",
+      "label": "Golf",
+      "level": 3,
+      "parent": "sports/racquet-and-bat-sports",
+      "aliases": [
+        "PGA",
+        "GolfInstruction"
+      ],
+      "description": "Golf videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "sports/endurance-and-extreme",
+      "label": "Endurance, Winter and Extreme Sports",
+      "level": 2,
+      "parent": "sports",
+      "aliases": [],
+      "description": "Endurance, Winter and Extreme Sports videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "sports/endurance-and-extreme/running-cycling-and-triathlon",
+      "label": "Running, Cycling and Triathlon",
+      "level": 3,
+      "parent": "sports/endurance-and-extreme",
+      "aliases": [
+        "Marathon",
+        "ProCycling"
+      ],
+      "description": "Running, Cycling and Triathlon videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "sports/endurance-and-extreme/snowboarding-skiing-and-ice-hockey",
+      "label": "Snowboarding, Skiing and Ice Hockey",
+      "level": 3,
+      "parent": "sports/endurance-and-extreme",
+      "aliases": [
+        "WinterSports",
+        "NHL"
+      ],
+      "description": "Snowboarding, Skiing and Ice Hockey videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "sports/endurance-and-extreme/skateboarding-surfing-and-climbing",
+      "label": "Skateboarding, Surfing and Climbing",
+      "level": 3,
+      "parent": "sports/endurance-and-extreme",
+      "aliases": [
+        "ActionSports",
+        "Bouldering"
+      ],
+      "description": "Skateboarding, Surfing and Climbing videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "health-and-fitness",
+      "label": "Health and Fitness",
+      "level": 1,
+      "parent": null,
+      "aliases": [
+        "Health"
+      ],
+      "description": "Physical fitness, mental health, nutrition, longevity, and personal wellness.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "health-and-fitness/fitness",
+      "label": "Fitness and Training",
+      "level": 2,
+      "parent": "health-and-fitness",
+      "aliases": [
+        "Fitness",
+        "Health/Fitness",
+        "Entertainment/Sports/Fitness"
+      ],
+      "description": "Fitness and Training videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "health-and-fitness/fitness/strength-training-and-bodybuilding",
+      "label": "Strength Training and Bodybuilding",
+      "level": 3,
+      "parent": "health-and-fitness/fitness",
+      "aliases": [
+        "Weightlifting",
+        "Hypertrophy"
+      ],
+      "description": "Strength Training and Bodybuilding videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "health-and-fitness/fitness/calisthenics-and-bodyweight",
+      "label": "Calisthenics and Bodyweight",
+      "level": 3,
+      "parent": "health-and-fitness/fitness",
+      "aliases": [
+        "Calisthenics",
+        "HIIT"
+      ],
+      "description": "Calisthenics and Bodyweight videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "health-and-fitness/fitness/yoga-pilates-and-mobility",
+      "label": "Yoga, Pilates and Mobility",
+      "level": 3,
+      "parent": "health-and-fitness/fitness",
+      "aliases": [
+        "Yoga",
+        "Stretching"
+      ],
+      "description": "Yoga, Pilates and Mobility videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "health-and-fitness/fitness/cardio-and-endurance-training",
+      "label": "Cardio and Endurance Training",
+      "level": 3,
+      "parent": "health-and-fitness/fitness",
+      "aliases": [
+        "AerobicTraining"
+      ],
+      "description": "Cardio and Endurance Training videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "health-and-fitness/nutrition",
+      "label": "Nutrition and Diet",
+      "level": 2,
+      "parent": "health-and-fitness",
+      "aliases": [
+        "Nutrition",
+        "Health/Nutrition"
+      ],
+      "description": "Nutrition and Diet videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "health-and-fitness/nutrition/macros-and-sports-nutrition",
+      "label": "Macros and Sports Nutrition",
+      "level": 3,
+      "parent": "health-and-fitness/nutrition",
+      "aliases": [
+        "Dietetics",
+        "Supplements"
+      ],
+      "description": "Macros and Sports Nutrition videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "health-and-fitness/nutrition/healthy-meal-planning",
+      "label": "Healthy Meal Planning",
+      "level": 3,
+      "parent": "health-and-fitness/nutrition",
+      "aliases": [
+        "CleanEating"
+      ],
+      "description": "Healthy Meal Planning videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "health-and-fitness/nutrition/metabolic-health-and-fasting",
+      "label": "Metabolic Health and Fasting",
+      "level": 3,
+      "parent": "health-and-fitness/nutrition",
+      "aliases": [
+        "IntermittentFasting"
+      ],
+      "description": "Metabolic Health and Fasting videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "health-and-fitness/mental-health",
+      "label": "Mental Health",
+      "level": 2,
+      "parent": "health-and-fitness",
+      "aliases": [
+        "MentalHealth",
+        "Health/MentalHealth"
+      ],
+      "description": "Mental Health videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "health-and-fitness/mental-health/anxiety-stress-and-burnout",
+      "label": "Anxiety, Stress and Burnout",
+      "level": 3,
+      "parent": "health-and-fitness/mental-health",
+      "aliases": [
+        "StressManagement"
+      ],
+      "description": "Anxiety, Stress and Burnout videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "health-and-fitness/mental-health/therapy-and-emotional-regulation",
+      "label": "Therapy and Emotional Regulation",
+      "level": 3,
+      "parent": "health-and-fitness/mental-health",
+      "aliases": [
+        "Psychotherapy",
+        "CBT"
+      ],
+      "description": "Therapy and Emotional Regulation videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "health-and-fitness/mental-health/adhd-and-neurodiversity",
+      "label": "ADHD and Neurodiversity",
+      "level": 3,
+      "parent": "health-and-fitness/mental-health",
+      "aliases": [
+        "Neurodiversity"
+      ],
+      "description": "ADHD and Neurodiversity videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "health-and-fitness/wellness",
+      "label": "Wellness and Longevity",
+      "level": 2,
+      "parent": "health-and-fitness",
+      "aliases": [
+        "Wellness",
+        "Health/Wellness"
+      ],
+      "description": "Wellness and Longevity videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "health-and-fitness/wellness/sleep-science-and-recovery",
+      "label": "Sleep Science and Recovery",
+      "level": 3,
+      "parent": "health-and-fitness/wellness",
+      "aliases": [
+        "SleepHygiene"
+      ],
+      "description": "Sleep Science and Recovery videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "health-and-fitness/wellness/meditation-and-mindfulness",
+      "label": "Meditation and Mindfulness",
+      "level": 3,
+      "parent": "health-and-fitness/wellness",
+      "aliases": [
+        "Mindfulness",
+        "Breathwork"
+      ],
+      "description": "Meditation and Mindfulness videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "health-and-fitness/wellness/longevity-and-healthy-aging",
+      "label": "Longevity and Healthy Aging",
+      "level": 3,
+      "parent": "health-and-fitness/wellness",
+      "aliases": [
+        "Biohacking",
+        "PreventiveHealth"
+      ],
+      "description": "Longevity and Healthy Aging videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "health-and-fitness/physical-therapy",
+      "label": "Physical Therapy and Ergonomics",
+      "level": 2,
+      "parent": "health-and-fitness",
+      "aliases": [],
+      "description": "Physical Therapy and Ergonomics videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "health-and-fitness/physical-therapy/posture-and-ergonomics",
+      "label": "Posture and Ergonomics",
+      "level": 3,
+      "parent": "health-and-fitness/physical-therapy",
+      "aliases": [
+        "BackPain",
+        "DeskErgonomics"
+      ],
+      "description": "Posture and Ergonomics videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "health-and-fitness/physical-therapy/injury-rehab-and-sports-medicine",
+      "label": "Injury Rehab and Sports Medicine",
+      "level": 3,
+      "parent": "health-and-fitness/physical-therapy",
+      "aliases": [
+        "Physiotherapy"
+      ],
+      "description": "Injury Rehab and Sports Medicine videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "health-and-fitness/personal-healthcare",
+      "label": "Personal Healthcare",
+      "level": 2,
+      "parent": "health-and-fitness",
+      "aliases": [],
+      "description": "Personal Healthcare videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "health-and-fitness/personal-healthcare/patient-education",
+      "label": "Patient Education",
+      "level": 3,
+      "parent": "health-and-fitness/personal-healthcare",
+      "aliases": [
+        "MedicalExplainers"
+      ],
+      "description": "Patient Education videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "health-and-fitness/personal-healthcare/dental-and-vision-care",
+      "label": "Dental and Vision Care",
+      "level": 3,
+      "parent": "health-and-fitness/personal-healthcare",
+      "aliases": [
+        "OralHealth"
+      ],
+      "description": "Dental and Vision Care videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "nature-and-environment",
+      "label": "Nature and Environment",
+      "level": 1,
+      "parent": null,
+      "aliases": [
+        "Environment",
+        "Nature"
+      ],
+      "description": "Climate change, sustainability, ecosystems, wildlife, and conservation.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "nature-and-environment/climate-change",
+      "label": "Climate Change",
+      "level": 2,
+      "parent": "nature-and-environment",
+      "aliases": [
+        "ClimateChange",
+        "Environment/ClimateChange"
+      ],
+      "description": "Climate Change videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "nature-and-environment/climate-change/decarbonization-and-clean-energy",
+      "label": "Decarbonization and Clean Energy",
+      "level": 3,
+      "parent": "nature-and-environment/climate-change",
+      "aliases": [
+        "RenewableEnergy",
+        "SolarAndWind"
+      ],
+      "description": "Decarbonization and Clean Energy videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "nature-and-environment/climate-change/climate-policy-and-adaptation",
+      "label": "Climate Policy and Adaptation",
+      "level": 3,
+      "parent": "nature-and-environment/climate-change",
+      "aliases": [
+        "ClimateAction",
+        "CarbonFootprint"
+      ],
+      "description": "Climate Policy and Adaptation videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "nature-and-environment/sustainability",
+      "label": "Sustainability",
+      "level": 2,
+      "parent": "nature-and-environment",
+      "aliases": [
+        "Environment/Sustainability"
+      ],
+      "description": "Sustainability videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "nature-and-environment/sustainability/circular-economy-and-zero-waste",
+      "label": "Circular Economy and Zero Waste",
+      "level": 3,
+      "parent": "nature-and-environment/sustainability",
+      "aliases": [
+        "ZeroWaste",
+        "Recycling"
+      ],
+      "description": "Circular Economy and Zero Waste videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "nature-and-environment/sustainability/sustainable-agriculture",
+      "label": "Sustainable Agriculture",
+      "level": 3,
+      "parent": "nature-and-environment/sustainability",
+      "aliases": [
+        "Permaculture",
+        "RegenerativeFarming"
+      ],
+      "description": "Sustainable Agriculture videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "nature-and-environment/wildlife",
+      "label": "Wildlife",
+      "level": 2,
+      "parent": "nature-and-environment",
+      "aliases": [
+        "Environment/Wildlife"
+      ],
+      "description": "Wildlife videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "nature-and-environment/wildlife/marine-wildlife",
+      "label": "Marine Wildlife",
+      "level": 3,
+      "parent": "nature-and-environment/wildlife",
+      "aliases": [
+        "OceanLife",
+        "CoralReefs"
+      ],
+      "description": "Marine Wildlife videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "nature-and-environment/wildlife/terrestrial-ecosystems",
+      "label": "Terrestrial Ecosystems",
+      "level": 3,
+      "parent": "nature-and-environment/wildlife",
+      "aliases": [
+        "Rainforests",
+        "SavannaWildlife"
+      ],
+      "description": "Terrestrial Ecosystems videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "nature-and-environment/wildlife/birdwatching-and-ornithology",
+      "label": "Birdwatching and Ornithology",
+      "level": 3,
+      "parent": "nature-and-environment/wildlife",
+      "aliases": [
+        "Birding"
+      ],
+      "description": "Birdwatching and Ornithology videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "nature-and-environment/conservation",
+      "label": "Conservation",
+      "level": 2,
+      "parent": "nature-and-environment",
+      "aliases": [
+        "Environment/Conservation"
+      ],
+      "description": "Conservation videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "nature-and-environment/conservation/rewilding-and-habitat-restoration",
+      "label": "Rewilding and Habitat Restoration",
+      "level": 3,
+      "parent": "nature-and-environment/conservation",
+      "aliases": [
+        "Rewilding",
+        "Reforestation"
+      ],
+      "description": "Rewilding and Habitat Restoration videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "nature-and-environment/conservation/endangered-species-protection",
+      "label": "Endangered Species Protection",
+      "level": 3,
+      "parent": "nature-and-environment/conservation",
+      "aliases": [
+        "Biodiversity"
+      ],
+      "description": "Endangered Species Protection videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "nature-and-environment/natural-phenomena",
+      "label": "Natural Phenomena and Landscapes",
+      "level": 2,
+      "parent": "nature-and-environment",
+      "aliases": [],
+      "description": "Natural Phenomena and Landscapes videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "nature-and-environment/natural-phenomena/extreme-weather-and-disasters",
+      "label": "Extreme Weather and Disasters",
+      "level": 3,
+      "parent": "nature-and-environment/natural-phenomena",
+      "aliases": [
+        "StormChasing",
+        "Volcanoes"
+      ],
+      "description": "Extreme Weather and Disasters videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "nature-and-environment/natural-phenomena/national-parks-and-wilderness",
+      "label": "National Parks and Wilderness",
+      "level": 3,
+      "parent": "nature-and-environment/natural-phenomena",
+      "aliases": [
+        "NationalParks"
+      ],
+      "description": "National Parks and Wilderness videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "nature-and-environment/botany-and-fungi",
+      "label": "Botany and Fungi",
+      "level": 2,
+      "parent": "nature-and-environment",
+      "aliases": [],
+      "description": "Botany and Fungi videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "nature-and-environment/botany-and-fungi/plant-biology-and-forestry",
+      "label": "Plant Biology and Forestry",
+      "level": 3,
+      "parent": "nature-and-environment/botany-and-fungi",
+      "aliases": [
+        "Botany",
+        "Forestry"
+      ],
+      "description": "Plant Biology and Forestry videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "nature-and-environment/botany-and-fungi/mycology-and-foraging",
+      "label": "Mycology and Foraging",
+      "level": 3,
+      "parent": "nature-and-environment/botany-and-fungi",
+      "aliases": [
+        "Mushrooms",
+        "Foraging"
+      ],
+      "description": "Mycology and Foraging videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "food-and-drink",
+      "label": "Food and Drink",
+      "level": 1,
+      "parent": null,
+      "aliases": [
+        "Food",
+        "Entertainment/Lifestyle/Food",
+        "Culinary"
+      ],
+      "description": "Cooking, baking, world cuisines, beverages, and food culture.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "food-and-drink/home-cooking",
+      "label": "Home Cooking and Recipes",
+      "level": 2,
+      "parent": "food-and-drink",
+      "aliases": [],
+      "description": "Home Cooking and Recipes videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "food-and-drink/home-cooking/quick-and-weeknight-meals",
+      "label": "Quick and Weeknight Meals",
+      "level": 3,
+      "parent": "food-and-drink/home-cooking",
+      "aliases": [
+        "MealPrep",
+        "EasyRecipes"
+      ],
+      "description": "Quick and Weeknight Meals videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "food-and-drink/home-cooking/culinary-techniques-and-knife-skills",
+      "label": "Culinary Techniques and Knife Skills",
+      "level": 3,
+      "parent": "food-and-drink/home-cooking",
+      "aliases": [
+        "FoodScience",
+        "CookingTips"
+      ],
+      "description": "Culinary Techniques and Knife Skills videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "food-and-drink/home-cooking/grilling-bbq-and-smoking",
+      "label": "Grilling, BBQ and Smoking",
+      "level": 3,
+      "parent": "food-and-drink/home-cooking",
+      "aliases": [
+        "Barbecue"
+      ],
+      "description": "Grilling, BBQ and Smoking videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "food-and-drink/baking",
+      "label": "Baking and Pastry",
+      "level": 2,
+      "parent": "food-and-drink",
+      "aliases": [],
+      "description": "Baking and Pastry videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "food-and-drink/baking/bread-and-sourdough",
+      "label": "Bread and Sourdough",
+      "level": 3,
+      "parent": "food-and-drink/baking",
+      "aliases": [
+        "ArtisanBread",
+        "Fermentation"
+      ],
+      "description": "Bread and Sourdough videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "food-and-drink/baking/cakes-cookies-and-desserts",
+      "label": "Cakes, Cookies and Desserts",
+      "level": 3,
+      "parent": "food-and-drink/baking",
+      "aliases": [
+        "Pastry",
+        "BakingRecipes"
+      ],
+      "description": "Cakes, Cookies and Desserts videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "food-and-drink/world-cuisines",
+      "label": "World Cuisines",
+      "level": 2,
+      "parent": "food-and-drink",
+      "aliases": [],
+      "description": "World Cuisines videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "food-and-drink/world-cuisines/asian-cuisines",
+      "label": "Asian Cuisines",
+      "level": 3,
+      "parent": "food-and-drink/world-cuisines",
+      "aliases": [
+        "JapaneseFood",
+        "ChineseCooking",
+        "KoreanFood",
+        "IndianFood"
+      ],
+      "description": "Asian Cuisines videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "food-and-drink/world-cuisines/european-and-mediterranean",
+      "label": "European and Mediterranean",
+      "level": 3,
+      "parent": "food-and-drink/world-cuisines",
+      "aliases": [
+        "ItalianCooking",
+        "FrenchCuisine"
+      ],
+      "description": "European and Mediterranean videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "food-and-drink/world-cuisines/americas-and-street-food",
+      "label": "Americas and Street Food",
+      "level": 3,
+      "parent": "food-and-drink/world-cuisines",
+      "aliases": [
+        "MexicanFood",
+        "StreetFood"
+      ],
+      "description": "Americas and Street Food videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "food-and-drink/beverages",
+      "label": "Coffee, Tea and Beverages",
+      "level": 2,
+      "parent": "food-and-drink",
+      "aliases": [],
+      "description": "Coffee, Tea and Beverages videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "food-and-drink/beverages/specialty-coffee-and-espresso",
+      "label": "Specialty Coffee and Espresso",
+      "level": 3,
+      "parent": "food-and-drink/beverages",
+      "aliases": [
+        "CoffeeBrewing",
+        "Barista"
+      ],
+      "description": "Specialty Coffee and Espresso videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "food-and-drink/beverages/tea-culture",
+      "label": "Tea Culture",
+      "level": 3,
+      "parent": "food-and-drink/beverages",
+      "aliases": [
+        "Matcha",
+        "LooseLeafTea"
+      ],
+      "description": "Tea Culture videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "food-and-drink/beverages/wine-craft-beer-and-cocktails",
+      "label": "Wine, Craft Beer and Cocktails",
+      "level": 3,
+      "parent": "food-and-drink/beverages",
+      "aliases": [
+        "Mixology",
+        "Sommelier"
+      ],
+      "description": "Wine, Craft Beer and Cocktails videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "food-and-drink/restaurants",
+      "label": "Restaurants and Food Reviews",
+      "level": 2,
+      "parent": "food-and-drink",
+      "aliases": [],
+      "description": "Restaurants and Food Reviews videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "food-and-drink/restaurants/fine-dining-and-chef-profiles",
+      "label": "Fine Dining and Chef Profiles",
+      "level": 3,
+      "parent": "food-and-drink/restaurants",
+      "aliases": [
+        "MichelinGuide"
+      ],
+      "description": "Fine Dining and Chef Profiles videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "food-and-drink/restaurants/food-tours-and-tasting",
+      "label": "Food Tours and Tasting",
+      "level": 3,
+      "parent": "food-and-drink/restaurants",
+      "aliases": [
+        "RestaurantReviews"
+      ],
+      "description": "Food Tours and Tasting videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "food-and-drink/special-diets",
+      "label": "Special Diets and Plant-Based",
+      "level": 2,
+      "parent": "food-and-drink",
+      "aliases": [],
+      "description": "Special Diets and Plant-Based videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "food-and-drink/special-diets/vegan-and-vegetarian-cooking",
+      "label": "Vegan and Vegetarian Cooking",
+      "level": 3,
+      "parent": "food-and-drink/special-diets",
+      "aliases": [
+        "PlantBased"
+      ],
+      "description": "Vegan and Vegetarian Cooking videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "food-and-drink/special-diets/gluten-free-and-allergy-friendly",
+      "label": "Gluten-Free and Allergy-Friendly",
+      "level": 3,
+      "parent": "food-and-drink/special-diets",
+      "aliases": [
+        "GlutenFree"
+      ],
+      "description": "Gluten-Free and Allergy-Friendly videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "travel",
+      "label": "Travel",
+      "level": 1,
+      "parent": null,
+      "aliases": [
+        "Entertainment/Travel"
+      ],
+      "description": "Destinations, adventure travel, aviation, cultural exploration, and travel guides.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "travel/destinations",
+      "label": "City Guides and Destinations",
+      "level": 2,
+      "parent": "travel",
+      "aliases": [],
+      "description": "City Guides and Destinations videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "travel/destinations/asia-pacific-travel",
+      "label": "Asia-Pacific Travel",
+      "level": 3,
+      "parent": "travel/destinations",
+      "aliases": [
+        "JapanTravel",
+        "SoutheastAsia"
+      ],
+      "description": "Asia-Pacific Travel videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "travel/destinations/european-travel",
+      "label": "European Travel",
+      "level": 3,
+      "parent": "travel/destinations",
+      "aliases": [
+        "EuropeBackpacking"
+      ],
+      "description": "European Travel videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "travel/destinations/americas-and-global-destinations",
+      "label": "Americas and Global Destinations",
+      "level": 3,
+      "parent": "travel/destinations",
+      "aliases": [
+        "RoadTrips"
+      ],
+      "description": "Americas and Global Destinations videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "travel/budget-travel",
+      "label": "Backpacking and Budget Travel",
+      "level": 2,
+      "parent": "travel",
+      "aliases": [],
+      "description": "Backpacking and Budget Travel videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "travel/budget-travel/solo-travel-and-hostels",
+      "label": "Solo Travel and Hostels",
+      "level": 3,
+      "parent": "travel/budget-travel",
+      "aliases": [
+        "SoloTravel"
+      ],
+      "description": "Solo Travel and Hostels videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "travel/budget-travel/digital-nomad-and-slow-travel",
+      "label": "Digital Nomad and Slow Travel",
+      "level": 3,
+      "parent": "travel/budget-travel",
+      "aliases": [
+        "DigitalNomad"
+      ],
+      "description": "Digital Nomad and Slow Travel videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "travel/aviation-and-transit",
+      "label": "Aviation, Trains and Transit",
+      "level": 2,
+      "parent": "travel",
+      "aliases": [],
+      "description": "Aviation, Trains and Transit videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "travel/aviation-and-transit/flight-reviews-and-airlines",
+      "label": "Flight Reviews and Airlines",
+      "level": 3,
+      "parent": "travel/aviation-and-transit",
+      "aliases": [
+        "AvGeek",
+        "CommercialAviation"
+      ],
+      "description": "Flight Reviews and Airlines videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "travel/aviation-and-transit/high-speed-rail-and-train-travel",
+      "label": "High-Speed Rail and Train Travel",
+      "level": 3,
+      "parent": "travel/aviation-and-transit",
+      "aliases": [
+        "TrainReviews",
+        "RailTravel"
+      ],
+      "description": "High-Speed Rail and Train Travel videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "travel/aviation-and-transit/cruises-and-maritime",
+      "label": "Cruises and Maritime",
+      "level": 3,
+      "parent": "travel/aviation-and-transit",
+      "aliases": [
+        "CruiseTravel"
+      ],
+      "description": "Cruises and Maritime videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "travel/outdoor-adventure",
+      "label": "Outdoor Adventure and Camping",
+      "level": 2,
+      "parent": "travel",
+      "aliases": [],
+      "description": "Outdoor Adventure and Camping videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "travel/outdoor-adventure/hiking-trekking-and-mountaineering",
+      "label": "Hiking, Trekking and Mountaineering",
+      "level": 3,
+      "parent": "travel/outdoor-adventure",
+      "aliases": [
+        "Backcountry"
+      ],
+      "description": "Hiking, Trekking and Mountaineering videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "travel/outdoor-adventure/camping-overlanding-and-vanlife",
+      "label": "Camping, Overlanding and Vanlife",
+      "level": 3,
+      "parent": "travel/outdoor-adventure",
+      "aliases": [
+        "Vanlife",
+        "RVLiving"
+      ],
+      "description": "Camping, Overlanding and Vanlife videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "travel/theme-parks",
+      "label": "Theme Parks and Attractions",
+      "level": 2,
+      "parent": "travel",
+      "aliases": [],
+      "description": "Theme Parks and Attractions videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "travel/theme-parks/roller-coasters-and-resorts",
+      "label": "Roller Coasters and Resorts",
+      "level": 3,
+      "parent": "travel/theme-parks",
+      "aliases": [
+        "ThemeParkHistory"
+      ],
+      "description": "Roller Coasters and Resorts videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "travel/theme-parks/museums-and-landmarks",
+      "label": "Museums and Landmarks",
+      "level": 3,
+      "parent": "travel/theme-parks",
+      "aliases": [
+        "CulturalTourism"
+      ],
+      "description": "Museums and Landmarks videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "travel/luxury-and-points",
+      "label": "Luxury Travel and Points",
+      "level": 2,
+      "parent": "travel",
+      "aliases": [],
+      "description": "Luxury Travel and Points videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "travel/luxury-and-points/hotels-and-resorts",
+      "label": "Hotels and Resorts",
+      "level": 3,
+      "parent": "travel/luxury-and-points",
+      "aliases": [
+        "HotelReviews"
+      ],
+      "description": "Hotels and Resorts videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "travel/luxury-and-points/travel-hacking-and-miles",
+      "label": "Travel Hacking and Miles",
+      "level": 3,
+      "parent": "travel/luxury-and-points",
+      "aliases": [
+        "CreditCardPoints"
+      ],
+      "description": "Travel Hacking and Miles videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "lifestyle-and-home",
+      "label": "Lifestyle and Home",
+      "level": 1,
+      "parent": null,
+      "aliases": [
+        "Lifestyle",
+        "Entertainment/Lifestyle"
+      ],
+      "description": "Home improvement, interior design, gardening, fashion, beauty, and relationships.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "lifestyle-and-home/interior-design",
+      "label": "Home and Interior Design",
+      "level": 2,
+      "parent": "lifestyle-and-home",
+      "aliases": [
+        "InteriorDesign",
+        "Arts/Design/InteriorDesign"
+      ],
+      "description": "Home and Interior Design videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "lifestyle-and-home/interior-design/home-decor-and-styling",
+      "label": "Home Decor and Styling",
+      "level": 3,
+      "parent": "lifestyle-and-home/interior-design",
+      "aliases": [
+        "RoomMakeover"
+      ],
+      "description": "Home Decor and Styling videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "lifestyle-and-home/interior-design/decluttering-and-minimalism",
+      "label": "Decluttering and Minimalism",
+      "level": 3,
+      "parent": "lifestyle-and-home/interior-design",
+      "aliases": [
+        "Minimalism",
+        "HomeOrganization"
+      ],
+      "description": "Decluttering and Minimalism videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "lifestyle-and-home/interior-design/tiny-homes-and-apartment-living",
+      "label": "Tiny Homes and Apartment Living",
+      "level": 3,
+      "parent": "lifestyle-and-home/interior-design",
+      "aliases": [
+        "SmallSpaces"
+      ],
+      "description": "Tiny Homes and Apartment Living videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "lifestyle-and-home/home-and-garden",
+      "label": "DIY, Home Improvement and Gardening",
+      "level": 2,
+      "parent": "lifestyle-and-home",
+      "aliases": [
+        "HomeAndGarden",
+        "Entertainment/Lifestyle/HomeAndGarden",
+        "DIY"
+      ],
+      "description": "DIY, Home Improvement and Gardening videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "lifestyle-and-home/home-and-garden/home-renovation-and-repair",
+      "label": "Home Renovation and Repair",
+      "level": 3,
+      "parent": "lifestyle-and-home/home-and-garden",
+      "aliases": [
+        "HomeImprovement",
+        "PlumbingAndElectrical"
+      ],
+      "description": "Home Renovation and Repair videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "lifestyle-and-home/home-and-garden/gardening-and-houseplants",
+      "label": "Gardening and Houseplants",
+      "level": 3,
+      "parent": "lifestyle-and-home/home-and-garden",
+      "aliases": [
+        "Gardening",
+        "UrbanGardening",
+        "Houseplants"
+      ],
+      "description": "Gardening and Houseplants videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "lifestyle-and-home/home-and-garden/smart-home-automation",
+      "label": "Smart Home Automation",
+      "level": 3,
+      "parent": "lifestyle-and-home/home-and-garden",
+      "aliases": [
+        "HomeAssistant",
+        "IoT"
+      ],
+      "description": "Smart Home Automation videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "lifestyle-and-home/fashion",
+      "label": "Fashion and Apparel",
+      "level": 2,
+      "parent": "lifestyle-and-home",
+      "aliases": [
+        "Fashion",
+        "Entertainment/Lifestyle/Fashion",
+        "FashionDesign",
+        "Arts/Design/FashionDesign"
+      ],
+      "description": "Fashion and Apparel videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "lifestyle-and-home/fashion/personal-style-and-wardrobe",
+      "label": "Personal Style and Wardrobe",
+      "level": 3,
+      "parent": "lifestyle-and-home/fashion",
+      "aliases": [
+        "Menswear",
+        "Womenswear"
+      ],
+      "description": "Personal Style and Wardrobe videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "lifestyle-and-home/fashion/streetwear-and-sneakers",
+      "label": "Streetwear and Sneakers",
+      "level": 3,
+      "parent": "lifestyle-and-home/fashion",
+      "aliases": [
+        "Sneakerhead"
+      ],
+      "description": "Streetwear and Sneakers videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "lifestyle-and-home/fashion/thrift-vintage-and-sustainable-fashion",
+      "label": "Thrift, Vintage and Sustainable Fashion",
+      "level": 3,
+      "parent": "lifestyle-and-home/fashion",
+      "aliases": [
+        "Thrifting"
+      ],
+      "description": "Thrift, Vintage and Sustainable Fashion videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "lifestyle-and-home/beauty-and-skincare",
+      "label": "Beauty, Grooming and Skincare",
+      "level": 2,
+      "parent": "lifestyle-and-home",
+      "aliases": [
+        "Beauty"
+      ],
+      "description": "Beauty, Grooming and Skincare videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "lifestyle-and-home/beauty-and-skincare/skincare-routines-and-dermatology",
+      "label": "Skincare Routines and Dermatology",
+      "level": 3,
+      "parent": "lifestyle-and-home/beauty-and-skincare",
+      "aliases": [
+        "Skincare"
+      ],
+      "description": "Skincare Routines and Dermatology videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "lifestyle-and-home/beauty-and-skincare/makeup-and-cosmetics",
+      "label": "Makeup and Cosmetics",
+      "level": 3,
+      "parent": "lifestyle-and-home/beauty-and-skincare",
+      "aliases": [
+        "MakeupTutorials"
+      ],
+      "description": "Makeup and Cosmetics videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "lifestyle-and-home/beauty-and-skincare/haircare-and-fragrance",
+      "label": "Haircare and Fragrance",
+      "level": 3,
+      "parent": "lifestyle-and-home/beauty-and-skincare",
+      "aliases": [
+        "Perfume",
+        "Grooming"
+      ],
+      "description": "Haircare and Fragrance videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "lifestyle-and-home/relationships",
+      "label": "Relationships and Social Life",
+      "level": 2,
+      "parent": "lifestyle-and-home",
+      "aliases": [],
+      "description": "Relationships and Social Life videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "lifestyle-and-home/relationships/dating-and-marriage",
+      "label": "Dating and Marriage",
+      "level": 3,
+      "parent": "lifestyle-and-home/relationships",
+      "aliases": [
+        "RelationshipAdvice"
+      ],
+      "description": "Dating and Marriage videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "lifestyle-and-home/relationships/friendship-and-social-skills",
+      "label": "Friendship and Social Skills",
+      "level": 3,
+      "parent": "lifestyle-and-home/relationships",
+      "aliases": [
+        "Charisma",
+        "Etiquette"
+      ],
+      "description": "Friendship and Social Skills videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "lifestyle-and-home/everyday-carry",
+      "label": "Everyday Carry and Consumer Gear",
+      "level": 2,
+      "parent": "lifestyle-and-home",
+      "aliases": [],
+      "description": "Everyday Carry and Consumer Gear videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "lifestyle-and-home/everyday-carry/edc-bags-and-stationary",
+      "label": "EDC, Bags and Stationary",
+      "level": 3,
+      "parent": "lifestyle-and-home/everyday-carry",
+      "aliases": [
+        "EverydayCarry",
+        "FountainPens"
+      ],
+      "description": "EDC, Bags and Stationary videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "lifestyle-and-home/everyday-carry/watches-and-accessories",
+      "label": "Watches and Accessories",
+      "level": 3,
+      "parent": "lifestyle-and-home/everyday-carry",
+      "aliases": [
+        "Horology"
+      ],
+      "description": "Watches and Accessories videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "automotive",
+      "label": "Automotive",
+      "level": 1,
+      "parent": null,
+      "aliases": [
+        "Cars",
+        "Vehicles"
+      ],
+      "description": "Car reviews, electric vehicles, maintenance, motorsports, and motorcycles.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "automotive/car-reviews",
+      "label": "Car Reviews and Buying",
+      "level": 2,
+      "parent": "automotive",
+      "aliases": [],
+      "description": "Car Reviews and Buying videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "automotive/car-reviews/new-car-reviews-and-comparisons",
+      "label": "New Car Reviews and Comparisons",
+      "level": 3,
+      "parent": "automotive/car-reviews",
+      "aliases": [
+        "AutoReviews"
+      ],
+      "description": "New Car Reviews and Comparisons videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "automotive/car-reviews/used-cars-and-buying-advice",
+      "label": "Used Cars and Buying Advice",
+      "level": 3,
+      "parent": "automotive/car-reviews",
+      "aliases": [
+        "CarMarket"
+      ],
+      "description": "Used Cars and Buying Advice videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "automotive/electric-vehicles",
+      "label": "Electric and Autonomous Vehicles",
+      "level": 2,
+      "parent": "automotive",
+      "aliases": [],
+      "description": "Electric and Autonomous Vehicles videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "automotive/electric-vehicles/ev-reviews-and-charging",
+      "label": "EV Reviews and Charging",
+      "level": 3,
+      "parent": "automotive/electric-vehicles",
+      "aliases": [
+        "ElectricVehicles",
+        "EVs"
+      ],
+      "description": "EV Reviews and Charging videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "automotive/electric-vehicles/autonomous-driving-tech",
+      "label": "Autonomous Driving Tech",
+      "level": 3,
+      "parent": "automotive/electric-vehicles",
+      "aliases": [
+        "SelfDrivingCars"
+      ],
+      "description": "Autonomous Driving Tech videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "automotive/repair-and-builds",
+      "label": "Auto Repair, Builds and Detailing",
+      "level": 2,
+      "parent": "automotive",
+      "aliases": [],
+      "description": "Auto Repair, Builds and Detailing videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "automotive/repair-and-builds/diy-mechanic-and-diagnostics",
+      "label": "DIY Mechanic and Diagnostics",
+      "level": 3,
+      "parent": "automotive/repair-and-builds",
+      "aliases": [
+        "CarRepair",
+        "Wrenching"
+      ],
+      "description": "DIY Mechanic and Diagnostics videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "automotive/repair-and-builds/project-cars-tuning-and-restorations",
+      "label": "Project Cars, Tuning and Restorations",
+      "level": 3,
+      "parent": "automotive/repair-and-builds",
+      "aliases": [
+        "CarBuilds",
+        "ClassicCars"
+      ],
+      "description": "Project Cars, Tuning and Restorations videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "automotive/repair-and-builds/auto-detailing",
+      "label": "Auto Detailing",
+      "level": 3,
+      "parent": "automotive/repair-and-builds",
+      "aliases": [
+        "CarDetailing"
+      ],
+      "description": "Auto Detailing videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "automotive/motorsports",
+      "label": "Motorsports",
+      "level": 2,
+      "parent": "automotive",
+      "aliases": [],
+      "description": "Motorsports videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "automotive/motorsports/formula-1-and-open-wheel",
+      "label": "Formula 1 and Open-Wheel",
+      "level": 3,
+      "parent": "automotive/motorsports",
+      "aliases": [
+        "Formula1",
+        "F1"
+      ],
+      "description": "Formula 1 and Open-Wheel videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "automotive/motorsports/endurance-rally-and-gt-racing",
+      "label": "Endurance, Rally and GT Racing",
+      "level": 3,
+      "parent": "automotive/motorsports",
+      "aliases": [
+        "WEC",
+        "SimRacing"
+      ],
+      "description": "Endurance, Rally and GT Racing videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "automotive/motorcycles",
+      "label": "Motorcycles and Two-Wheelers",
+      "level": 2,
+      "parent": "automotive",
+      "aliases": [],
+      "description": "Motorcycles and Two-Wheelers videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "automotive/motorcycles/motorcycle-reviews-and-riding",
+      "label": "Motorcycle Reviews and Riding",
+      "level": 3,
+      "parent": "automotive/motorcycles",
+      "aliases": [
+        "MotoVlogs"
+      ],
+      "description": "Motorcycle Reviews and Riding videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "automotive/motorcycles/e-bikes-and-micro-mobility",
+      "label": "E-Bikes and Micro-Mobility",
+      "level": 3,
+      "parent": "automotive/motorcycles",
+      "aliases": [
+        "EBikes"
+      ],
+      "description": "E-Bikes and Micro-Mobility videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "automotive/off-road-and-heavy",
+      "label": "Trucks, Off-Road and Heavy Machinery",
+      "level": 2,
+      "parent": "automotive",
+      "aliases": [],
+      "description": "Trucks, Off-Road and Heavy Machinery videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "automotive/off-road-and-heavy/4x4-and-off-roading",
+      "label": "4x4 and Off-Roading",
+      "level": 3,
+      "parent": "automotive/off-road-and-heavy",
+      "aliases": [
+        "OffRoad"
+      ],
+      "description": "4x4 and Off-Roading videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "automotive/off-road-and-heavy/commercial-vehicles-and-tractors",
+      "label": "Commercial Vehicles and Tractors",
+      "level": 3,
+      "parent": "automotive/off-road-and-heavy",
+      "aliases": [
+        "HeavyEquipment"
+      ],
+      "description": "Commercial Vehicles and Tractors videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "pets-and-animals",
+      "label": "Pets and Animals",
+      "level": 1,
+      "parent": null,
+      "aliases": [
+        "Pets",
+        "Animals"
+      ],
+      "description": "Companion pets, veterinary care, aquariums, livestock, and animal behavior.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "pets-and-animals/dogs",
+      "label": "Dogs and Canine Care",
+      "level": 2,
+      "parent": "pets-and-animals",
+      "aliases": [],
+      "description": "Dogs and Canine Care videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "pets-and-animals/dogs/dog-training-and-behavior",
+      "label": "Dog Training and Behavior",
+      "level": 3,
+      "parent": "pets-and-animals/dogs",
+      "aliases": [
+        "DogTraining"
+      ],
+      "description": "Dog Training and Behavior videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "pets-and-animals/dogs/dog-breeds-and-grooming",
+      "label": "Dog Breeds and Grooming",
+      "level": 3,
+      "parent": "pets-and-animals/dogs",
+      "aliases": [
+        "DogGrooming"
+      ],
+      "description": "Dog Breeds and Grooming videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "pets-and-animals/cats",
+      "label": "Cats and Feline Care",
+      "level": 2,
+      "parent": "pets-and-animals",
+      "aliases": [],
+      "description": "Cats and Feline Care videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "pets-and-animals/cats/cat-behavior-and-enrichment",
+      "label": "Cat Behavior and Enrichment",
+      "level": 3,
+      "parent": "pets-and-animals/cats",
+      "aliases": [
+        "CatCare"
+      ],
+      "description": "Cat Behavior and Enrichment videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "pets-and-animals/cats/kitten-rescue-and-fostering",
+      "label": "Kitten Rescue and Fostering",
+      "level": 3,
+      "parent": "pets-and-animals/cats",
+      "aliases": [
+        "CatRescue"
+      ],
+      "description": "Kitten Rescue and Fostering videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "pets-and-animals/aquariums-and-exotics",
+      "label": "Aquariums, Reptiles and Exotic Pets",
+      "level": 2,
+      "parent": "pets-and-animals",
+      "aliases": [],
+      "description": "Aquariums, Reptiles and Exotic Pets videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "pets-and-animals/aquariums-and-exotics/aquascaping-and-fishkeeping",
+      "label": "Aquascaping and Fishkeeping",
+      "level": 3,
+      "parent": "pets-and-animals/aquariums-and-exotics",
+      "aliases": [
+        "Aquariums",
+        "ReefTank"
+      ],
+      "description": "Aquascaping and Fishkeeping videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "pets-and-animals/aquariums-and-exotics/reptiles-amphibians-and-terrariums",
+      "label": "Reptiles, Amphibians and Terrariums",
+      "level": 3,
+      "parent": "pets-and-animals/aquariums-and-exotics",
+      "aliases": [
+        "Herpetology",
+        "Terrariums"
+      ],
+      "description": "Reptiles, Amphibians and Terrariums videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "pets-and-animals/aquariums-and-exotics/birds-and-small-mammals",
+      "label": "Birds and Small Mammals",
+      "level": 3,
+      "parent": "pets-and-animals/aquariums-and-exotics",
+      "aliases": [
+        "Parrots",
+        "Hamsters"
+      ],
+      "description": "Birds and Small Mammals videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "pets-and-animals/vet-and-rescue",
+      "label": "Veterinary Medicine and Animal Rescue",
+      "level": 2,
+      "parent": "pets-and-animals",
+      "aliases": [],
+      "description": "Veterinary Medicine and Animal Rescue videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "pets-and-animals/vet-and-rescue/veterinary-stories-and-pet-health",
+      "label": "Veterinary Stories and Pet Health",
+      "level": 3,
+      "parent": "pets-and-animals/vet-and-rescue",
+      "aliases": [
+        "VetMed"
+      ],
+      "description": "Veterinary Stories and Pet Health videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "pets-and-animals/vet-and-rescue/animal-shelters-and-wildlife-rehab",
+      "label": "Animal Shelters and Wildlife Rehab",
+      "level": 3,
+      "parent": "pets-and-animals/vet-and-rescue",
+      "aliases": [
+        "AnimalRescue"
+      ],
+      "description": "Animal Shelters and Wildlife Rehab videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "pets-and-animals/equestrian",
+      "label": "Horses and Equestrian",
+      "level": 2,
+      "parent": "pets-and-animals",
+      "aliases": [],
+      "description": "Horses and Equestrian videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "pets-and-animals/equestrian/horse-riding-and-training",
+      "label": "Horse Riding and Training",
+      "level": 3,
+      "parent": "pets-and-animals/equestrian",
+      "aliases": [
+        "Horsemanship"
+      ],
+      "description": "Horse Riding and Training videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "pets-and-animals/equestrian/farrier-and-hoof-care",
+      "label": "Farrier and Hoof Care",
+      "level": 3,
+      "parent": "pets-and-animals/equestrian",
+      "aliases": [
+        "HoofTrimming"
+      ],
+      "description": "Farrier and Hoof Care videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "pets-and-animals/farm-animals",
+      "label": "Homesteading and Farm Animals",
+      "level": 2,
+      "parent": "pets-and-animals",
+      "aliases": [],
+      "description": "Homesteading and Farm Animals videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "pets-and-animals/farm-animals/backyard-chickens-and-beekeeping",
+      "label": "Backyard Chickens and Beekeeping",
+      "level": 3,
+      "parent": "pets-and-animals/farm-animals",
+      "aliases": [
+        "Beekeeping",
+        "Poultry"
+      ],
+      "description": "Backyard Chickens and Beekeeping videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "pets-and-animals/farm-animals/livestock-and-ranching",
+      "label": "Livestock and Ranching",
+      "level": 3,
+      "parent": "pets-and-animals/farm-animals",
+      "aliases": [
+        "DairyFarming"
+      ],
+      "description": "Livestock and Ranching videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "hobbies-and-crafts",
+      "label": "Hobbies and Crafts",
+      "level": 1,
+      "parent": null,
+      "aliases": [
+        "Hobbies",
+        "Crafts"
+      ],
+      "description": "Maker projects, woodworking, 3D printing, textiles, models, and collecting.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "hobbies-and-crafts/woodworking-and-metal",
+      "label": "Woodworking and Metalworking",
+      "level": 2,
+      "parent": "hobbies-and-crafts",
+      "aliases": [],
+      "description": "Woodworking and Metalworking videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "hobbies-and-crafts/woodworking-and-metal/fine-woodworking-and-cabinetry",
+      "label": "Fine Woodworking and Cabinetry",
+      "level": 3,
+      "parent": "hobbies-and-crafts/woodworking-and-metal",
+      "aliases": [
+        "Woodworking",
+        "Carpentry"
+      ],
+      "description": "Fine Woodworking and Cabinetry videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "hobbies-and-crafts/woodworking-and-metal/machining-welding-and-blacksmithing",
+      "label": "Machining, Welding and Blacksmithing",
+      "level": 3,
+      "parent": "hobbies-and-crafts/woodworking-and-metal",
+      "aliases": [
+        "Metalworking",
+        "CNC"
+      ],
+      "description": "Machining, Welding and Blacksmithing videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "hobbies-and-crafts/maker-and-3d-printing",
+      "label": "3D Printing and Maker Electronics",
+      "level": 2,
+      "parent": "hobbies-and-crafts",
+      "aliases": [],
+      "description": "3D Printing and Maker Electronics videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "hobbies-and-crafts/maker-and-3d-printing/3d-printing-and-cad",
+      "label": "3D Printing and CAD",
+      "level": 3,
+      "parent": "hobbies-and-crafts/maker-and-3d-printing",
+      "aliases": [
+        "3DPrinting",
+        "CADDesign"
+      ],
+      "description": "3D Printing and CAD videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "hobbies-and-crafts/maker-and-3d-printing/arduino-raspberry-pi-and-soldering",
+      "label": "Arduino, Raspberry Pi and Soldering",
+      "level": 3,
+      "parent": "hobbies-and-crafts/maker-and-3d-printing",
+      "aliases": [
+        "DIYElectronics"
+      ],
+      "description": "Arduino, Raspberry Pi and Soldering videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "hobbies-and-crafts/textiles-and-fiber",
+      "label": "Fiber Arts, Sewing and Leathercraft",
+      "level": 2,
+      "parent": "hobbies-and-crafts",
+      "aliases": [],
+      "description": "Fiber Arts, Sewing and Leathercraft videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "hobbies-and-crafts/textiles-and-fiber/knitting-crochet-and-embroidery",
+      "label": "Knitting, Crochet and Embroidery",
+      "level": 3,
+      "parent": "hobbies-and-crafts/textiles-and-fiber",
+      "aliases": [
+        "Knitting",
+        "Crochet"
+      ],
+      "description": "Knitting, Crochet and Embroidery videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "hobbies-and-crafts/textiles-and-fiber/sewing-quilting-and-cosplay",
+      "label": "Sewing, Quilting and Cosplay",
+      "level": 3,
+      "parent": "hobbies-and-crafts/textiles-and-fiber",
+      "aliases": [
+        "CosplayMaking",
+        "Tailoring"
+      ],
+      "description": "Sewing, Quilting and Cosplay videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "hobbies-and-crafts/textiles-and-fiber/leatherworking-and-bookbinding",
+      "label": "Leatherworking and Bookbinding",
+      "level": 3,
+      "parent": "hobbies-and-crafts/textiles-and-fiber",
+      "aliases": [
+        "Leathercraft"
+      ],
+      "description": "Leatherworking and Bookbinding videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "hobbies-and-crafts/models-and-miniatures",
+      "label": "Scale Models, Miniatures and RC",
+      "level": 2,
+      "parent": "hobbies-and-crafts",
+      "aliases": [],
+      "description": "Scale Models, Miniatures and RC videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "hobbies-and-crafts/models-and-miniatures/miniature-painting-and-dioramas",
+      "label": "Miniature Painting and Dioramas",
+      "level": 3,
+      "parent": "hobbies-and-crafts/models-and-miniatures",
+      "aliases": [
+        "WarhammerPainting",
+        "Dioramas"
+      ],
+      "description": "Miniature Painting and Dioramas videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "hobbies-and-crafts/models-and-miniatures/scale-modeling-and-gunpla",
+      "label": "Scale Modeling and Gunpla",
+      "level": 3,
+      "parent": "hobbies-and-crafts/models-and-miniatures",
+      "aliases": [
+        "Gunpla",
+        "ModelTrains"
+      ],
+      "description": "Scale Modeling and Gunpla videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "hobbies-and-crafts/models-and-miniatures/rc-planes-cars-and-fpv",
+      "label": "RC Planes, Cars and FPV",
+      "level": 3,
+      "parent": "hobbies-and-crafts/models-and-miniatures",
+      "aliases": [
+        "RCHobbies",
+        "FPVDrones"
+      ],
+      "description": "RC Planes, Cars and FPV videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "hobbies-and-crafts/puzzles-and-magic",
+      "label": "Puzzles, Magic and Speedcubing",
+      "level": 2,
+      "parent": "hobbies-and-crafts",
+      "aliases": [],
+      "description": "Puzzles, Magic and Speedcubing videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "hobbies-and-crafts/puzzles-and-magic/rubiks-cubes-and-mechanical-puzzles",
+      "label": "Rubiks Cubes and Mechanical Puzzles",
+      "level": 3,
+      "parent": "hobbies-and-crafts/puzzles-and-magic",
+      "aliases": [
+        "Speedcubing"
+      ],
+      "description": "Rubiks Cubes and Mechanical Puzzles videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "hobbies-and-crafts/puzzles-and-magic/cardistry-magic-and-chess",
+      "label": "Cardistry, Magic and Chess",
+      "level": 3,
+      "parent": "hobbies-and-crafts/puzzles-and-magic",
+      "aliases": [
+        "Chess",
+        "SleightOfHand"
+      ],
+      "description": "Cardistry, Magic and Chess videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "hobbies-and-crafts/collecting",
+      "label": "Collecting and Antiques",
+      "level": 2,
+      "parent": "hobbies-and-crafts",
+      "aliases": [],
+      "description": "Collecting and Antiques videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "hobbies-and-crafts/collecting/coins-stamps-and-memorabilia",
+      "label": "Coins, Stamps and Memorabilia",
+      "level": 3,
+      "parent": "hobbies-and-crafts/collecting",
+      "aliases": [
+        "Numismatics"
+      ],
+      "description": "Coins, Stamps and Memorabilia videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "hobbies-and-crafts/collecting/toy-and-vintage-restoration",
+      "label": "Toy and Vintage Restoration",
+      "level": 3,
+      "parent": "hobbies-and-crafts/collecting",
+      "aliases": [
+        "ToolRestoration"
+      ],
+      "description": "Toy and Vintage Restoration videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "kids-and-family",
+      "label": "Kids and Family",
+      "level": 1,
+      "parent": null,
+      "aliases": [
+        "Family",
+        "Parenting"
+      ],
+      "description": "Parenting, early childhood education, family activities, and children's media.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "kids-and-family/parenting",
+      "label": "Parenting and Child Development",
+      "level": 2,
+      "parent": "kids-and-family",
+      "aliases": [],
+      "description": "Parenting and Child Development videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "kids-and-family/parenting/pregnancy-baby-and-toddler-care",
+      "label": "Pregnancy, Baby and Toddler Care",
+      "level": 3,
+      "parent": "kids-and-family/parenting",
+      "aliases": [
+        "BabyCare"
+      ],
+      "description": "Pregnancy, Baby and Toddler Care videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "kids-and-family/parenting/gentle-parenting-and-teen-advice",
+      "label": "Gentle Parenting and Teen Advice",
+      "level": 3,
+      "parent": "kids-and-family/parenting",
+      "aliases": [
+        "ChildPsychology"
+      ],
+      "description": "Gentle Parenting and Teen Advice videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "kids-and-family/early-learning",
+      "label": "Early Childhood Learning",
+      "level": 2,
+      "parent": "kids-and-family",
+      "aliases": [],
+      "description": "Early Childhood Learning videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "kids-and-family/early-learning/nursery-rhymes-and-kids-songs",
+      "label": "Nursery Rhymes and Kids Songs",
+      "level": 3,
+      "parent": "kids-and-family/early-learning",
+      "aliases": [
+        "KidsMusic"
+      ],
+      "description": "Nursery Rhymes and Kids Songs videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "kids-and-family/early-learning/reading-phonics-and-counting",
+      "label": "Reading, Phonics and Counting",
+      "level": 3,
+      "parent": "kids-and-family/early-learning",
+      "aliases": [
+        "PreschoolLearning"
+      ],
+      "description": "Reading, Phonics and Counting videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "kids-and-family/kids-science",
+      "label": "Kids Science and Curiosity",
+      "level": 2,
+      "parent": "kids-and-family",
+      "aliases": [],
+      "description": "Kids Science and Curiosity videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "kids-and-family/kids-science/fun-science-experiments-for-kids",
+      "label": "Fun Science Experiments for Kids",
+      "level": 3,
+      "parent": "kids-and-family/kids-science",
+      "aliases": [
+        "KidsSTEM"
+      ],
+      "description": "Fun Science Experiments for Kids videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "kids-and-family/kids-science/dinosaurs-space-and-animals-for-kids",
+      "label": "Dinosaurs, Space and Animals for Kids",
+      "level": 3,
+      "parent": "kids-and-family/kids-science",
+      "aliases": [
+        "KidsNature"
+      ],
+      "description": "Dinosaurs, Space and Animals for Kids videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "kids-and-family/kids-animation",
+      "label": "Kids Animation and Stories",
+      "level": 2,
+      "parent": "kids-and-family",
+      "aliases": [],
+      "description": "Kids Animation and Stories videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "kids-and-family/kids-animation/animated-cartoons-for-kids",
+      "label": "Animated Cartoons for Kids",
+      "level": 3,
+      "parent": "kids-and-family/kids-animation",
+      "aliases": [
+        "KidsCartoons"
+      ],
+      "description": "Animated Cartoons for Kids videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "kids-and-family/kids-animation/bedtime-stories-and-read-alouds",
+      "label": "Bedtime Stories and Read-Alouds",
+      "level": 3,
+      "parent": "kids-and-family/kids-animation",
+      "aliases": [
+        "Storytime"
+      ],
+      "description": "Bedtime Stories and Read-Alouds videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "kids-and-family/family-activities",
+      "label": "Toys, Crafts and Family Play",
+      "level": 2,
+      "parent": "kids-and-family",
+      "aliases": [],
+      "description": "Toys, Crafts and Family Play videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "kids-and-family/family-activities/lego-and-building-toys",
+      "label": "LEGO and Building Toys",
+      "level": 3,
+      "parent": "kids-and-family/family-activities",
+      "aliases": [
+        "LegoBuilds"
+      ],
+      "description": "LEGO and Building Toys videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "kids-and-family/family-activities/arts-and-crafts-for-kids",
+      "label": "Arts and Crafts for Kids",
+      "level": 3,
+      "parent": "kids-and-family/family-activities",
+      "aliases": [
+        "FamilyCrafts"
+      ],
+      "description": "Arts and Crafts for Kids videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "kids-and-family/homeschooling",
+      "label": "Homeschooling and Family Life",
+      "level": 2,
+      "parent": "kids-and-family",
+      "aliases": [],
+      "description": "Homeschooling and Family Life videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "kids-and-family/homeschooling/homeschool-curricula-and-tips",
+      "label": "Homeschool Curricula and Tips",
+      "level": 3,
+      "parent": "kids-and-family/homeschooling",
+      "aliases": [
+        "Homeschool"
+      ],
+      "description": "Homeschool Curricula and Tips videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "kids-and-family/homeschooling/family-traditions-and-holidays",
+      "label": "Family Traditions and Holidays",
+      "level": 3,
+      "parent": "kids-and-family/homeschooling",
+      "aliases": [
+        "HolidayPlanning"
+      ],
+      "description": "Family Traditions and Holidays videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "vlogs-and-personal",
+      "label": "Vlogs and Personal",
+      "level": 1,
+      "parent": null,
+      "aliases": [
+        "Vlogs",
+        "Personal"
+      ],
+      "description": "Daily vlogs, creator lifestyle, life milestones, ASMR, and personal storytelling.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "vlogs-and-personal/daily-vlogs",
+      "label": "Daily and Lifestyle Vlogs",
+      "level": 2,
+      "parent": "vlogs-and-personal",
+      "aliases": [],
+      "description": "Daily and Lifestyle Vlogs videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "vlogs-and-personal/daily-vlogs/day-in-the-life",
+      "label": "Day in the Life",
+      "level": 3,
+      "parent": "vlogs-and-personal/daily-vlogs",
+      "aliases": [
+        "DayInTheLife",
+        "SilentVlogs"
+      ],
+      "description": "Day in the Life videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "vlogs-and-personal/daily-vlogs/weekly-recaps-and-routines",
+      "label": "Weekly Recaps and Routines",
+      "level": 3,
+      "parent": "vlogs-and-personal/daily-vlogs",
+      "aliases": [
+        "MorningRoutine"
+      ],
+      "description": "Weekly Recaps and Routines videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "vlogs-and-personal/student-vlogs",
+      "label": "Student and Campus Life",
+      "level": 2,
+      "parent": "vlogs-and-personal",
+      "aliases": [],
+      "description": "Student and Campus Life videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "vlogs-and-personal/student-vlogs/study-with-me-and-grad-school",
+      "label": "Study With Me and Grad School",
+      "level": 3,
+      "parent": "vlogs-and-personal/student-vlogs",
+      "aliases": [
+        "StudyWithMe",
+        "CollegeVlogs"
+      ],
+      "description": "Study With Me and Grad School videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "vlogs-and-personal/student-vlogs/dorm-tours-and-admissions",
+      "label": "Dorm Tours and Admissions",
+      "level": 3,
+      "parent": "vlogs-and-personal/student-vlogs",
+      "aliases": [
+        "UniLife"
+      ],
+      "description": "Dorm Tours and Admissions videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "vlogs-and-personal/creator-life",
+      "label": "Work, Tech and Creator Life",
+      "level": 2,
+      "parent": "vlogs-and-personal",
+      "aliases": [],
+      "description": "Work, Tech and Creator Life videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "vlogs-and-personal/creator-life/software-engineer-and-office-vlogs",
+      "label": "Software Engineer and Office Vlogs",
+      "level": 3,
+      "parent": "vlogs-and-personal/creator-life",
+      "aliases": [
+        "TechVlog"
+      ],
+      "description": "Software Engineer and Office Vlogs videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "vlogs-and-personal/creator-life/youtube-creator-behind-the-scenes",
+      "label": "YouTube Creator Behind-the-Scenes",
+      "level": 3,
+      "parent": "vlogs-and-personal/creator-life",
+      "aliases": [
+        "CreatorEconomy"
+      ],
+      "description": "YouTube Creator Behind-the-Scenes videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "vlogs-and-personal/expat-life",
+      "label": "Moving, Expat and Cultural Life",
+      "level": 2,
+      "parent": "vlogs-and-personal",
+      "aliases": [],
+      "description": "Moving, Expat and Cultural Life videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "vlogs-and-personal/expat-life/living-abroad-and-expat-diaries",
+      "label": "Living Abroad and Expat Diaries",
+      "level": 3,
+      "parent": "vlogs-and-personal/expat-life",
+      "aliases": [
+        "ExpatVlogs"
+      ],
+      "description": "Living Abroad and Expat Diaries videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "vlogs-and-personal/expat-life/apartment-hunting-and-moving-vlogs",
+      "label": "Apartment Hunting and Moving Vlogs",
+      "level": 3,
+      "parent": "vlogs-and-personal/expat-life",
+      "aliases": [
+        "MovingVlog"
+      ],
+      "description": "Apartment Hunting and Moving Vlogs videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "vlogs-and-personal/personal-essays",
+      "label": "Personal Essays and Reflections",
+      "level": 2,
+      "parent": "vlogs-and-personal",
+      "aliases": [],
+      "description": "Personal Essays and Reflections videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "vlogs-and-personal/personal-essays/life-updates-q-and-a-and-milestones",
+      "label": "Life Updates, Q&A and Milestones",
+      "level": 3,
+      "parent": "vlogs-and-personal/personal-essays",
+      "aliases": [
+        "LifeUpdate"
+      ],
+      "description": "Life Updates, Q&A and Milestones videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "vlogs-and-personal/personal-essays/digital-minimalism-and-journaling",
+      "label": "Digital Minimalism and Journaling",
+      "level": 3,
+      "parent": "vlogs-and-personal/personal-essays",
+      "aliases": [
+        "Journaling"
+      ],
+      "description": "Digital Minimalism and Journaling videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "vlogs-and-personal/asmr-and-ambience",
+      "label": "ASMR, Ambience and Relaxation",
+      "level": 2,
+      "parent": "vlogs-and-personal",
+      "aliases": [],
+      "description": "ASMR, Ambience and Relaxation videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "vlogs-and-personal/asmr-and-ambience/asmr-triggers-and-roleplay",
+      "label": "ASMR Triggers and Roleplay",
+      "level": 3,
+      "parent": "vlogs-and-personal/asmr-and-ambience",
+      "aliases": [
+        "ASMR"
+      ],
+      "description": "ASMR Triggers and Roleplay videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    },
+    {
+      "id": "vlogs-and-personal/asmr-and-ambience/cozy-ambience-and-background-soundscapes",
+      "label": "Cozy Ambience and Background Soundscapes",
+      "level": 3,
+      "parent": "vlogs-and-personal/asmr-and-ambience",
+      "aliases": [
+        "WhiteNoise",
+        "CafeAmbience"
+      ],
+      "description": "Cozy Ambience and Background Soundscapes videos and topics.",
+      "status": "active",
+      "added_in": "1.0.0"
+    }
+  ]
+}
