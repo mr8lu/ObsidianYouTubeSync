@@ -33,6 +33,25 @@ GEMINI.md
 PROMOTION.md
 
 .venv/
-\n# MkDocs\nsite/\n
+# MkDocs
+site/
+
 !docs/**/*.md
 !docs/*.md
+!docs/wrapped.md
+
+# YouTube Wrapped runtime & generated data
+sample/
+data/
+uploads/
+cache/
+*.db
+*.sqlite
+*.sqlite3
+node_modules/
+web/node_modules/
+web/dist/
+*.tsbuildinfo
+.demo_credentials*
+demo_credentials*
+
