@@ -225,11 +225,14 @@ def authenticate_user(
 
 
 def _public_user(user: Dict[str, Any]) -> Dict[str, Any]:
+    share_flag = bool(user.get("share_display_name"))
     return {
         "id": int(user["id"]),
         "email": user["email"],
         "display_name": user.get("display_name"),
-        "share_display_name": bool(user.get("share_display_name")),
+        "timezone": user.get("timezone") or "America/New_York",
+        "share_display_name": share_flag,
+        "share_display_name_opt_in": share_flag,
         "is_admin": bool(user.get("is_admin")),
         "created_at": user.get("created_at"),
     }

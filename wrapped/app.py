@@ -4,7 +4,9 @@ from __future__ import annotations
 
 import logging
 import os
-from typing import Any, Dict, Optional
+import threading
+from typing import Any, Callable, Dict, Optional
+from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 import uvicorn
 from fastapi import (
@@ -21,13 +23,33 @@ from fastapi import (
 )
 from pydantic import BaseModel, Field
 
-from wrapped import auth, db, takeout
+from wrapped import aggregates, auth, db, enrich, tagger, takeout
 
 logger = logging.getLogger(__name__)
 
 MAX_UPLOAD_BYTES = 50 * 1024 * 1024  # 50 MB request cap
+APP_VERSION = "0.3.0"
+_BACKGROUND_WORKER_LOCK = threading.Lock()
 
-app = FastAPI(title="YouTube Wrapped API", version="0.2.0")
+app = FastAPI(title="YouTube Wrapped API", version=APP_VERSION)
+
+
+@app.middleware("http")
+async def security_headers_middleware(request: Request, call_next: Callable[[Request], Any]) -> Response:
+    response: Response = await call_next(request)
+    response.headers["X-Content-Type-Options"] = "nosniff"
+    response.headers["Referrer-Policy"] = "no-referrer"
+    response.headers["X-Frame-Options"] = "DENY"
+    response.headers["Content-Security-Policy"] = (
+        "default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; "
+        "script-src 'self'; connect-src 'self'; frame-ancestors 'none'"
+    )
+    return response
+
+
+@app.get("/api/health")
+def api_health() -> Dict[str, str]:
+    return {"status": "ok", "version": APP_VERSION}
 
 
 class SignupRequest(BaseModel):
@@ -36,6 +58,8 @@ class SignupRequest(BaseModel):
     password: str = Field(..., min_length=1)
     display_name: Optional[str] = None
     share_display_name: bool = False
+    share_display_name_opt_in: Optional[bool] = None
+    timezone: Optional[str] = None
 
 
 class LoginRequest(BaseModel):
@@ -43,31 +67,132 @@ class LoginRequest(BaseModel):
     password: str = Field(..., min_length=1)
 
 
+class UpdateMeRequest(BaseModel):
+    display_name: Optional[str] = None
+    timezone: Optional[str] = None
+    share_display_name: Optional[bool] = None
+    share_display_name_opt_in: Optional[bool] = None
+
+
 class ShareCreateRequest(BaseModel):
     year: Optional[int] = None
 
 
 def run_enrichment_background_job(user_id: int, upload_id: int, job_id: int) -> None:
-    """Placeholder background enrichment job for M2 (M3 fills in real metadata + Gemini tagging)."""
-    try:
-        with db.db_session() as conn:
-            job = db.get_job_for_user(user_id, conn, job_id)
-            total = int(job["total"]) if job else 0
-            db.update_upload_status_for_user(user_id, conn, upload_id, status="ready")
-            db.update_job_for_user(
-                user_id,
-                conn,
-                job_id,
-                status="ready",
-                progress=total,
-                total=total,
-                message="Parsed and ready",
-            )
-    except Exception as exc:
-        logger.exception("Background enrichment job failed for upload %s", upload_id)
-        with db.db_session() as conn:
-            db.update_upload_status_for_user(user_id, conn, upload_id, status="error", error=str(exc))
-            db.update_job_for_user(user_id, conn, job_id, status="error", message=str(exc))
+    """
+    Single-worker background job:
+    1) Metadata enrichment (`enrich.enrich_videos_for_user`)
+    2) Gemini topic tagging (`tagger.tag_videos_for_user`)
+    3) Recap snapshot computation (`db.get_or_create_recap_for_user`)
+    Updates `jobs.progress`, `jobs.status`, and `jobs.message` throughout.
+    """
+    with _BACKGROUND_WORKER_LOCK:
+        try:
+            # Phase 1: Metadata enrichment (0..45%)
+            with db.db_session() as conn:
+                if db.get_user_by_id(conn, user_id) is None:
+                    return
+                db.update_job_for_user(
+                    user_id,
+                    conn,
+                    job_id,
+                    status="running",
+                    progress=5,
+                    total=100,
+                    message="Enriching video durations and channel metadata...",
+                )
+
+                def _enrich_progress(done: int, total: int) -> None:
+                    pct = 5 + int((done / max(1, total)) * 40)
+                    db.update_job_for_user(
+                        user_id,
+                        conn,
+                        job_id,
+                        status="running",
+                        progress=pct,
+                        total=100,
+                        message=f"Enriched metadata for {done}/{total} videos",
+                    )
+
+                enrich_stats = enrich.enrich_videos_for_user(
+                    conn,
+                    user_id=user_id,
+                    upload_id=upload_id,
+                    progress_cb=_enrich_progress,
+                )
+
+            # Phase 2: Gemini topic tagging (45..85%)
+            with db.db_session() as conn:
+                if db.get_user_by_id(conn, user_id) is None:
+                    return
+                db.update_job_for_user(
+                    user_id,
+                    conn,
+                    job_id,
+                    status="running",
+                    progress=45,
+                    total=100,
+                    message="Tagging topics with Gemini...",
+                )
+
+                def _tag_progress(done: int, total: int) -> None:
+                    pct = 45 + int((done / max(1, total)) * 40)
+                    db.update_job_for_user(
+                        user_id,
+                        conn,
+                        job_id,
+                        status="running",
+                        progress=pct,
+                        total=100,
+                        message=f"Tagged {done}/{total} videos with Gemini",
+                    )
+
+                tag_stats = tagger.tag_videos_for_user(
+                    conn,
+                    user_id=user_id,
+                    upload_id=upload_id,
+                    progress_cb=_tag_progress,
+                )
+
+            # Phase 3: Compute and save year-in-review recap snapshot (85..100%)
+            with db.db_session() as conn:
+                if db.get_user_by_id(conn, user_id) is None:
+                    return
+                db.update_job_for_user(
+                    user_id,
+                    conn,
+                    job_id,
+                    status="running",
+                    progress=90,
+                    total=100,
+                    message="Computing year-in-review recap...",
+                )
+                db.get_or_create_recap_for_user(
+                    user_id,
+                    conn,
+                    year=None,
+                    topics_status_message=tag_stats.get("message"),
+                )
+
+                final_status = "partial" if tag_stats.get("status") == "partial_daily_cap" else "ready"
+                final_msg = (
+                    f"Ready (enriched {enrich_stats.get('total', 0)} videos; {tag_stats.get('message', '')})"
+                )
+                db.update_upload_status_for_user(user_id, conn, upload_id, status=final_status)
+                db.update_job_for_user(
+                    user_id,
+                    conn,
+                    job_id,
+                    status=final_status,
+                    progress=100,
+                    total=100,
+                    message=final_msg,
+                )
+        except Exception as exc:
+            logger.exception("Background enrichment job failed for upload %s", upload_id)
+            with db.db_session() as conn:
+                db.update_upload_status_for_user(user_id, conn, upload_id, status="error", error=str(exc))
+                db.update_job_for_user(user_id, conn, job_id, status="error", message=str(exc))
 
 
 def _client_ip(request: Request) -> str:
@@ -131,6 +256,55 @@ def api_logout(request: Request, response: Response) -> Dict[str, Any]:
 @app.get("/api/me")
 def api_me(current_user: Dict[str, Any] = Depends(auth.get_current_user)) -> Dict[str, Any]:
     return {"user": current_user}
+
+
+@app.patch("/api/me")
+def api_update_me(
+    payload: UpdateMeRequest,
+    current_user: Dict[str, Any] = Depends(auth.get_current_user),
+) -> Dict[str, Any]:
+    user_id = int(current_user["id"])
+    tz_val: Optional[str] = None
+    if payload.timezone is not None:
+        tz_clean = payload.timezone.strip()
+        try:
+            ZoneInfo(tz_clean)
+        except (ZoneInfoNotFoundError, ValueError) as exc:
+            raise HTTPException(
+                status_code=status.HTTP_400_BAD_REQUEST,
+                detail=f"Invalid IANA timezone: {tz_clean}",
+            ) from exc
+        tz_val = tz_clean
+
+    share_opt: Optional[bool] = None
+    if payload.share_display_name_opt_in is not None:
+        share_opt = bool(payload.share_display_name_opt_in)
+    elif payload.share_display_name is not None:
+        share_opt = bool(payload.share_display_name)
+
+    with db.db_session() as conn:
+        updated = db.update_user_settings_for_user(
+            user_id,
+            conn,
+            display_name=payload.display_name,
+            timezone_name=tz_val,
+            share_display_name=share_opt,
+        )
+    if updated is None:
+        raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="User not found")
+    return {"user": auth._public_user(updated)}
+
+
+@app.delete("/api/me")
+def api_delete_me(
+    response: Response,
+    current_user: Dict[str, Any] = Depends(auth.get_current_user),
+) -> Dict[str, Any]:
+    user_id = int(current_user["id"])
+    with db.db_session() as conn:
+        db.delete_user_by_id(conn, user_id)
+    auth.clear_session_cookie(response)
+    return {"ok": True}
 
 
 @app.post("/api/uploads")
@@ -245,10 +419,15 @@ def api_get_job(
 @app.get("/api/recap")
 def api_get_recap(
     year: Optional[int] = Query(default=None),
+    refresh: bool = Query(default=False),
     current_user: Dict[str, Any] = Depends(auth.get_current_user),
 ) -> Dict[str, Any]:
     user_id = int(current_user["id"])
     with db.db_session() as conn:
+        if not refresh:
+            latest = db.get_latest_recap_for_user(user_id, conn, year=year)
+            if latest is not None:
+                return latest["data"]
         recap_rec = db.get_or_create_recap_for_user(user_id, conn, year=year)
     return recap_rec["data"]
 

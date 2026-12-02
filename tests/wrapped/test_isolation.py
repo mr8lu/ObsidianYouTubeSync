@@ -16,6 +16,9 @@ from wrapped.app import app
 def temp_db(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> Path:
     db_file = tmp_path / "test_isolation.db"
     monkeypatch.setenv("WRAPPED_DB", str(db_file))
+    monkeypatch.delenv("GEMINI_API_KEY", raising=False)
+    monkeypatch.delenv("YOUTUBE_API_KEY", raising=False)
+    monkeypatch.delenv("WRAPPED_YTDLP", raising=False)
     db.init_db(db_file)
     return db_file
 

@@ -207,6 +207,14 @@ MIGRATIONS: List[Tuple[int, str, str]] = [
         CREATE INDEX IF NOT EXISTS idx_login_attempts_ip ON login_attempts(ip, attempted_at);
         """,
     ),
+    (
+        2,
+        "add_user_timezone_and_tag_ontology_version",
+        """
+        ALTER TABLE users ADD COLUMN timezone TEXT NOT NULL DEFAULT 'America/New_York';
+        ALTER TABLE video_tags ADD COLUMN ontology_version TEXT;
+        """,
+    ),
 ]
 
 
@@ -278,13 +286,15 @@ def create_user(
     display_name: Optional[str] = None,
     is_admin: bool = False,
     share_display_name: bool = False,
+    timezone_name: str = "America/New_York",
 ) -> Dict[str, Any]:
     clean_email = email.strip().lower()
     now = iso_now()
+    tz_clean = (timezone_name or "America/New_York").strip() or "America/New_York"
     cur = conn.execute(
         """
-        INSERT INTO users (email, password_hash, display_name, share_display_name, is_admin, created_at)
-        VALUES (?, ?, ?, ?, ?, ?)
+        INSERT INTO users (email, password_hash, display_name, share_display_name, is_admin, timezone, created_at)
+        VALUES (?, ?, ?, ?, ?, ?, ?)
         """,
         (
             clean_email,
@@ -292,6 +302,7 @@ def create_user(
             (display_name or "").strip() or None,
             1 if share_display_name else 0,
             1 if is_admin else 0,
+            tz_clean,
             now,
         ),
     )
@@ -301,7 +312,7 @@ def create_user(
 
 def get_user_by_id(conn: sqlite3.Connection, user_id: int) -> Optional[Dict[str, Any]]:
     row = conn.execute(
-        "SELECT id, email, password_hash, display_name, share_display_name, is_admin, created_at FROM users WHERE id = ?",
+        "SELECT id, email, password_hash, display_name, share_display_name, is_admin, timezone, created_at FROM users WHERE id = ?",
         (user_id,),
     ).fetchone()
     if not row:
@@ -309,13 +320,15 @@ def get_user_by_id(conn: sqlite3.Connection, user_id: int) -> Optional[Dict[str,
     d = dict(row)
     d["is_admin"] = bool(d["is_admin"])
     d["share_display_name"] = bool(d["share_display_name"])
+    d["share_display_name_opt_in"] = bool(d["share_display_name"])
+    d["timezone"] = d.get("timezone") or "America/New_York"
     return d
 
 
 def get_user_by_email(conn: sqlite3.Connection, email: str) -> Optional[Dict[str, Any]]:
     clean_email = email.strip().lower()
     row = conn.execute(
-        "SELECT id, email, password_hash, display_name, share_display_name, is_admin, created_at FROM users WHERE email = ?",
+        "SELECT id, email, password_hash, display_name, share_display_name, is_admin, timezone, created_at FROM users WHERE email = ?",
         (clean_email,),
     ).fetchone()
     if not row:
@@ -323,26 +336,71 @@ def get_user_by_email(conn: sqlite3.Connection, email: str) -> Optional[Dict[str
     d = dict(row)
     d["is_admin"] = bool(d["is_admin"])
     d["share_display_name"] = bool(d["share_display_name"])
+    d["share_display_name_opt_in"] = bool(d["share_display_name"])
+    d["timezone"] = d.get("timezone") or "America/New_York"
     return d
 
 
 def list_all_users(conn: sqlite3.Connection) -> List[Dict[str, Any]]:
     rows = conn.execute(
-        "SELECT id, email, display_name, share_display_name, is_admin, created_at FROM users ORDER BY id ASC"
+        "SELECT id, email, display_name, share_display_name, is_admin, timezone, created_at FROM users ORDER BY id ASC"
     ).fetchall()
     out = []
     for r in rows:
         d = dict(r)
         d["is_admin"] = bool(d["is_admin"])
         d["share_display_name"] = bool(d["share_display_name"])
+        d["share_display_name_opt_in"] = bool(d["share_display_name"])
+        d["timezone"] = d.get("timezone") or "America/New_York"
         out.append(d)
     return out
 
 
+def update_user_settings_for_user(
+    user_id: int,
+    conn: sqlite3.Connection,
+    display_name: Optional[str] = None,
+    timezone_name: Optional[str] = None,
+    share_display_name: Optional[bool] = None,
+) -> Optional[Dict[str, Any]]:
+    existing = get_user_by_id(conn, int(user_id))
+    if not existing:
+        return None
+    new_display = existing.get("display_name")
+    if display_name is not None:
+        new_display = display_name.strip() or None
+    new_tz = existing.get("timezone") or "America/New_York"
+    if timezone_name is not None:
+        new_tz = timezone_name.strip() or "America/New_York"
+    new_share = existing.get("share_display_name", False)
+    if share_display_name is not None:
+        new_share = bool(share_display_name)
+    conn.execute(
+        """
+        UPDATE users
+        SET display_name = ?, timezone = ?, share_display_name = ?
+        WHERE id = ?
+        """,
+        (new_display, new_tz, 1 if new_share else 0, int(user_id)),
+    )
+    return get_user_by_id(conn, int(user_id))
+
+
+def delete_user_by_id(conn: sqlite3.Connection, user_id: int) -> bool:
+    """Delete a user account and all its user-scoped data and sessions."""
+    uid = int(user_id)
+    delete_all_data_for_user(uid, conn)
+    conn.execute("DELETE FROM sessions WHERE user_id = ?", (uid,))
+    cur = conn.execute("DELETE FROM users WHERE id = ?", (uid,))
+    return cur.rowcount > 0
+
+
 def delete_user_by_email(conn: sqlite3.Connection, email: str) -> bool:
     clean_email = email.strip().lower()
-    cur = conn.execute("DELETE FROM users WHERE email = ?", (clean_email,))
-    return cur.rowcount > 0
+    user = get_user_by_email(conn, clean_email)
+    if not user:
+        return False
+    return delete_user_by_id(conn, int(user["id"]))
 
 
 def create_invite(
@@ -683,6 +741,12 @@ def get_latest_recap_for_user(
     conn: sqlite3.Connection,
     year: Optional[int] = None,
 ) -> Optional[Dict[str, Any]]:
+    has_events = conn.execute(
+        "SELECT 1 FROM watch_events WHERE user_id = ? LIMIT 1",
+        (int(user_id),),
+    ).fetchone()
+    if not has_events:
+        return None
     if year is not None:
         row = conn.execute(
             "SELECT id, user_id, year, created_at, data_json FROM recaps WHERE user_id = ? AND year = ? ORDER BY id DESC LIMIT 1",
@@ -704,19 +768,18 @@ def get_or_create_recap_for_user(
     user_id: int,
     conn: sqlite3.Connection,
     year: Optional[int] = None,
+    *,
+    topics_status_message: Optional[str] = None,
 ) -> Dict[str, Any]:
-    effective_year = int(year) if year is not None else None
-    if effective_year is None:
-        max_row = conn.execute(
-            "SELECT MAX(substr(watched_at, 1, 4)) AS max_yr FROM watch_events WHERE user_id = ?",
-            (int(user_id),),
-        ).fetchone()
-        if max_row and max_row["max_yr"] and str(max_row["max_yr"]).isdigit():
-            effective_year = int(max_row["max_yr"])
-        else:
-            effective_year = utc_now().year
+    from wrapped import aggregates
 
-    data = compute_basic_recap_for_user(user_id, conn, year=effective_year)
+    data = aggregates.compute_year_in_review(
+        conn,
+        int(user_id),
+        year=year,
+        topics_status_message=topics_status_message,
+    )
+    effective_year = int(data["year"])
     return save_recap_for_user(user_id, conn, year=effective_year, data=data)
 
 
@@ -793,20 +856,43 @@ def revoke_share_link_for_user(
 
 SANITIZED_AGGREGATE_RECAP_KEYS = {
     "year",
+    "timezone",
+    "topics_available",
+    "topic_coverage_pct",
+    "totals",
     "total_watches",
     "unique_videos",
     "unique_channels",
+    "estimated_minutes",
+    "total_hours",
+    "days_active",
+    "percent_estimated",
     "music_watches",
     "short_watches",
+    "shorts_count",
     "top_channels",
-    "top_topics",
-    "total_hours",
+    "top_channels_by_minutes",
+    "top_channels_by_watches",
     "top_domains",
     "top_categories",
+    "top_topics",
     "top_entities",
-    "monthly_counts",
+    "top_formats",
+    "streaks",
+    "longest_streak",
+    "current_streak",
+    "busiest_day",
+    "busiest_hour",
+    "day_of_week_distribution",
     "weekday_counts",
+    "hourly_histogram",
     "hour_counts",
+    "monthly_minutes_series",
+    "monthly_counts",
+    "late_night_share_pct",
+    "weekend_vs_weekday",
+    "music_vs_video",
+    "fun_cards",
     "archetype",
 }
 

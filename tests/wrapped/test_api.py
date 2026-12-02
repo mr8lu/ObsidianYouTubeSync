@@ -22,6 +22,9 @@ def temp_data_dir(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> Path:
     data_dir.mkdir(parents=True, exist_ok=True)
     db_file = data_dir / "wrapped.db"
     monkeypatch.setenv("WRAPPED_DB", str(db_file))
+    monkeypatch.delenv("GEMINI_API_KEY", raising=False)
+    monkeypatch.delenv("YOUTUBE_API_KEY", raising=False)
+    monkeypatch.delenv("WRAPPED_YTDLP", raising=False)
     db.init_db(db_file)
     return data_dir
 
@@ -174,3 +177,94 @@ def test_bind_host_refuses_0_0_0_0_by_default(monkeypatch: pytest.MonkeyPatch) -
     monkeypatch.setenv("WRAPPED_HOST", "0.0.0.0")
     with pytest.raises(RuntimeError, match="Refusing to bind to 0.0.0.0"):
         app_mod.resolve_bind_host()
+
+
+def test_health_and_security_headers(temp_data_dir: Path) -> None:
+    client = TestClient(app)
+    res = client.get("/api/health")
+    assert res.status_code == 200
+    body = res.json()
+    assert body["status"] == "ok"
+    assert "version" in body
+
+    assert res.headers.get("X-Content-Type-Options") == "nosniff"
+    assert res.headers.get("Referrer-Policy") == "no-referrer"
+    assert res.headers.get("X-Frame-Options") == "DENY"
+    csp = res.headers.get("Content-Security-Policy", "")
+    assert "default-src 'self'" in csp
+    assert "img-src 'self' data: blob:" in csp
+
+
+def test_patch_me_and_delete_me_account_isolation(temp_data_dir: Path) -> None:
+    db_file = temp_data_dir / "wrapped.db"
+    with db.db_session(db_file) as conn:
+        inv1 = db.create_invite(conn, max_uses=1)["code"]
+        inv2 = db.create_invite(conn, max_uses=1)["code"]
+
+    c1 = TestClient(app)
+    c2 = TestClient(app)
+
+    r1 = c1.post(
+        "/api/auth/signup",
+        json={
+            "invite_code": inv1,
+            "email": "delete_me@example.com",
+            "password": "passwordDeleteMe123",
+            "display_name": "BeforePatch",
+        },
+    )
+    assert r1.status_code == 200
+    assert r1.json()["user"]["timezone"] == "America/New_York"
+
+    r2 = c2.post(
+        "/api/auth/signup",
+        json={
+            "invite_code": inv2,
+            "email": "survivor@example.com",
+            "password": "passwordSurvivor123",
+            "display_name": "Survivor",
+        },
+    )
+    assert r2.status_code == 200
+
+    # PATCH /api/me updates display_name, timezone, share_display_name_opt_in
+    patch_res = c1.patch(
+        "/api/me",
+        json={
+            "display_name": "AfterPatch",
+            "timezone": "Asia/Tokyo",
+            "share_display_name_opt_in": True,
+        },
+    )
+    assert patch_res.status_code == 200
+    u1 = patch_res.json()["user"]
+    assert u1["display_name"] == "AfterPatch"
+    assert u1["timezone"] == "Asia/Tokyo"
+    assert u1["share_display_name_opt_in"] is True
+    assert u1["share_display_name"] is True
+
+    # Invalid timezone rejected with 400
+    bad_tz = c1.patch("/api/me", json={"timezone": "Not/AZone"})
+    assert bad_tz.status_code == 400
+
+    # Upload data for both users
+    json_bytes = (FIXTURES_DIR / "watch-history.json").read_bytes()
+    c1.post("/api/uploads", files={"file": ("watch-history.json", json_bytes, "application/json")})
+    c2.post("/api/uploads", files={"file": ("watch-history.json", json_bytes, "application/json")})
+
+    s1 = c1.post("/api/share", json={"year": 2026}).json()
+    s2 = c2.post("/api/share", json={"year": 2026}).json()
+
+    # DELETE /api/me removes User 1 account, sessions, and all data while User 2 is untouched
+    del_res = c1.delete("/api/me")
+    assert del_res.status_code == 200
+    assert del_res.json()["ok"] is True
+
+    # User 1 session and public share are gone
+    assert c1.get("/api/me").status_code == 401
+    assert c2.get(f"/api/public/share/{s1['token']}").status_code == 404
+
+    # User 2 account, uploads, and share remain intact
+    assert c2.get("/api/me").status_code == 200
+    assert len(c2.get("/api/uploads").json()["uploads"]) == 1
+    assert c2.get(f"/api/public/share/{s2['token']}").status_code == 200
